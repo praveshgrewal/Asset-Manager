@@ -117,7 +117,16 @@ export default function Home() {
               transition={{ delay: 0.3, duration: 0.8 }}
               className="relative hidden lg:block"
             >
-              {/* Illustration Placeholder - Using CSS/Icons instead of stock image for reliability */}
+              {/* Main Logo Image in Hero Section */}
+              <div className="relative z-20 mb-12 transform rotate-[-1deg] hover:rotate-0 transition-transform duration-500">
+                <img 
+                  src="/images/hsv-logo.jpg" 
+                  alt="HSV Group Logo" 
+                  className="w-full max-w-sm mx-auto rounded-3xl shadow-2xl border border-white/20"
+                />
+              </div>
+
+              {/* Illustration Placeholder */}
               <div className="relative z-10 bg-white p-6 rounded-3xl shadow-2xl border border-slate-100 max-w-md mx-auto transform rotate-[-2deg]">
                 <div className="flex items-center gap-4 mb-6">
                   <div className="h-12 w-12 rounded-full bg-green-100 flex items-center justify-center text-green-600">
