@@ -1,0 +1,386 @@
+import { motion } from "framer-motion";
+import { Navbar } from "@/components/Navbar";
+import { Footer } from "@/components/Footer";
+import { ContactForm } from "@/components/ContactForm";
+import { Button } from "@/components/ui/button";
+import { 
+  CheckCircle2, 
+  Users, 
+  Building2, 
+  FileText, 
+  ShieldCheck, 
+  ArrowRight,
+  TrendingUp,
+  Award,
+  Clock,
+  Briefcase
+} from "lucide-react";
+import { useInView } from "react-intersection-observer";
+import { useState, useEffect } from "react";
+
+// Animation Variants
+const fadeIn = {
+  hidden: { opacity: 0, y: 20 },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.6 } }
+};
+
+const staggerContainer = {
+  hidden: { opacity: 0 },
+  visible: {
+    opacity: 1,
+    transition: {
+      staggerChildren: 0.2
+    }
+  }
+};
+
+function CountUp({ end, suffix = "" }: { end: number, suffix?: string }) {
+  const [count, setCount] = useState(0);
+  const { ref, inView } = useInView({ triggerOnce: true, threshold: 0.5 });
+
+  useEffect(() => {
+    if (inView) {
+      let start = 0;
+      const duration = 2000;
+      const increment = end / (duration / 16);
+      
+      const timer = setInterval(() => {
+        start += increment;
+        if (start >= end) {
+          setCount(end);
+          clearInterval(timer);
+        } else {
+          setCount(Math.floor(start));
+        }
+      }, 16);
+      
+      return () => clearInterval(timer);
+    }
+  }, [inView, end]);
+
+  return <span ref={ref} className="font-bold text-4xl md:text-5xl text-gradient">{count}{suffix}</span>;
+}
+
+export default function Home() {
+  const [contactRef, inViewContact] = useInView({ triggerOnce: true, threshold: 0.1 });
+
+  return (
+    <div className="min-h-screen flex flex-col font-sans">
+      <Navbar />
+
+      {/* HERO SECTION */}
+      <section className="relative pt-32 pb-20 lg:pt-40 lg:pb-32 overflow-hidden bg-gradient-to-br from-slate-50 to-white">
+        {/* Abstract Background Shapes */}
+        <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-primary/5 rounded-full blur-[100px] -translate-y-1/2 translate-x-1/2" />
+        <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-secondary/5 rounded-full blur-[80px] translate-y-1/2 -translate-x-1/4" />
+        
+        <div className="container mx-auto px-4 md:px-6 relative z-10">
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            <motion.div 
+              initial="hidden"
+              animate="visible"
+              variants={fadeIn}
+              className="max-w-2xl"
+            >
+              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 text-primary font-semibold text-sm mb-6">
+                <span className="relative flex h-2 w-2">
+                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+                  <span className="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+                </span>
+                Trusted by 500+ Enterprises
+              </div>
+              <h1 className="text-4xl md:text-6xl font-bold font-display leading-[1.1] mb-6 text-slate-900">
+                Accuracy, Compliance, & <span className="text-gradient">Peace of Mind</span> for Your Business
+              </h1>
+              <p className="text-lg md:text-xl text-slate-600 mb-8 leading-relaxed">
+                Streamline your HR and Payroll processes with our enterprise-grade outsourcing solutions. We handle the complexities so you can focus on growth.
+              </p>
+              <div className="flex flex-col sm:flex-row gap-4">
+                <Button 
+                  onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
+                  className="h-14 px-8 text-lg rounded-full bg-gradient-brand shadow-xl shadow-primary/25 hover:shadow-2xl hover:shadow-primary/30 hover:-translate-y-1 transition-all"
+                >
+                  Request a Demo
+                </Button>
+                <Button 
+                  variant="outline"
+                  className="h-14 px-8 text-lg rounded-full border-2 hover:bg-slate-50 text-slate-700"
+                >
+                  Talk to an Expert
+                </Button>
+              </div>
+            </motion.div>
+            
+            <motion.div 
+              initial={{ opacity: 0, x: 20 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ delay: 0.3, duration: 0.8 }}
+              className="relative hidden lg:block"
+            >
+              {/* Illustration Placeholder - Using CSS/Icons instead of stock image for reliability */}
+              <div className="relative z-10 bg-white p-6 rounded-3xl shadow-2xl border border-slate-100 max-w-md mx-auto transform rotate-[-2deg]">
+                <div className="flex items-center gap-4 mb-6">
+                  <div className="h-12 w-12 rounded-full bg-green-100 flex items-center justify-center text-green-600">
+                    <CheckCircle2 className="w-6 h-6" />
+                  </div>
+                  <div>
+                    <div className="text-sm text-slate-500">Payroll Status</div>
+                    <div className="font-bold text-slate-900">Processed Successfully</div>
+                  </div>
+                  <div className="ml-auto text-green-600 font-bold">100%</div>
+                </div>
+                
+                <div className="space-y-4">
+                  <div className="h-24 bg-slate-50 rounded-xl p-4 flex items-center justify-between">
+                    <div className="flex gap-3 items-center">
+                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center text-blue-600">
+                        <Users className="w-5 h-5" />
+                      </div>
+                      <div>
+                        <div className="text-xs text-slate-500">Active Employees</div>
+                        <div className="font-bold">1,248</div>
+                      </div>
+                    </div>
+                    <div className="h-8 w-24 bg-green-50 text-green-700 rounded-lg flex items-center justify-center text-xs font-bold">
+                      +12% Growth
+                    </div>
+                  </div>
+                  
+                  <div className="h-24 bg-slate-50 rounded-xl p-4 flex items-center justify-between">
+                    <div className="flex gap-3 items-center">
+                      <div className="w-10 h-10 rounded-full bg-purple-100 flex items-center justify-center text-purple-600">
+                        <ShieldCheck className="w-5 h-5" />
+                      </div>
+                      <div>
+                        <div className="text-xs text-slate-500">Compliance Score</div>
+                        <div className="font-bold">Excellent</div>
+                      </div>
+                    </div>
+                    <div className="h-2 w-24 bg-gray-200 rounded-full overflow-hidden">
+                      <div className="h-full bg-purple-500 w-[95%]"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              {/* Decorative elements behind */}
+              <div className="absolute top-10 -right-10 w-full h-full bg-gradient-to-br from-primary/20 to-secondary/20 rounded-3xl rotate-[5deg] -z-10 blur-sm"></div>
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
+      {/* STATS SECTION */}
+      <section className="py-12 bg-white border-b border-slate-100">
+        <div className="container mx-auto px-4">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
+            <StatsCard icon={<Clock className="w-6 h-6" />} value={15} suffix="+" label="Years Experience" />
+            <StatsCard icon={<Briefcase className="w-6 h-6" />} value={500} suffix="+" label="Enterprise Clients" />
+            <StatsCard icon={<FileText className="w-6 h-6" />} value={100} suffix="k+" label="Payrolls/Month" />
+            <StatsCard icon={<Award className="w-6 h-6" />} value={99} suffix="%" label="Client Retention" />
+          </div>
+        </div>
+      </section>
+
+      {/* SERVICES SECTION */}
+      <section id="services" className="py-24 bg-slate-50">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="text-center max-w-3xl mx-auto mb-16">
+            <h2 className="text-3xl md:text-4xl font-bold font-display text-slate-900 mb-4">Comprehensive HR Solutions</h2>
+            <p className="text-lg text-slate-600">We provide end-to-end services designed to optimize your workforce management and ensure absolute compliance.</p>
+          </div>
+
+          <motion.div 
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, margin: "-100px" }}
+            variants={staggerContainer}
+            className="grid md:grid-cols-2 lg:grid-cols-3 gap-8"
+          >
+            <ServiceCard 
+              icon={<TrendingUp />} 
+              title="Payroll Outsourcing" 
+              description="End-to-end payroll processing with 100% accuracy. We handle calculations, tax deductions, and disbursements."
+            />
+            <ServiceCard 
+              icon={<Users />} 
+              title="HR Management" 
+              description="Complete lifecycle management from onboarding to separation, ensuring a seamless employee experience."
+            />
+            <ServiceCard 
+              icon={<ShieldCheck />} 
+              title="Statutory Compliance" 
+              description="Navigate complex labor laws with ease. We ensure your business remains compliant with all local regulations."
+            />
+            <ServiceCard 
+              icon={<Building2 />} 
+              title="EOR Solutions" 
+              description="Expand your business globally without establishing legal entities. We act as the Employer of Record."
+            />
+            <ServiceCard 
+              icon={<FileText />} 
+              title="Staffing Services" 
+              description="Strategic talent acquisition to help you find the right people for permanent and temporary roles."
+            />
+            <ServiceCard 
+              icon={<Award />} 
+              title="Employee Self-Service" 
+              description="Empower your workforce with a modern portal for payslips, leave management, and tax declarations."
+            />
+          </motion.div>
+        </div>
+      </section>
+
+      {/* CLIENTS / TRUST SECTION */}
+      <section id="clients" className="py-20 bg-white">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="text-center mb-12">
+            <h2 className="text-2xl font-bold font-display text-slate-900">Trusted by Market Leaders</h2>
+          </div>
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 items-center opacity-70 grayscale hover:grayscale-0 transition-all duration-500">
+            {/* Logo Placeholders - In production these would be SVGs/Images */}
+            {[1, 2, 3, 4, 5, 6].map((i) => (
+              <div key={i} className="h-12 bg-slate-100 rounded flex items-center justify-center text-slate-400 font-bold hover:bg-slate-200 transition-colors">
+                CLIENT LOGO {i}
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* WHY US SECTION */}
+      <section className="py-24 bg-slate-900 text-white relative overflow-hidden">
+        {/* Background Texture */}
+        <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#ffffff33_1px,transparent_1px)] [background-size:16px_16px]"></div>
+        
+        <div className="container mx-auto px-4 md:px-6 relative z-10">
+          <div className="grid lg:grid-cols-2 gap-16 items-center">
+            <div>
+              <h2 className="text-3xl md:text-4xl font-bold font-display mb-6">Why Choose HSV Group?</h2>
+              <div className="space-y-8">
+                <FeatureItem 
+                  title="Unmatched Accuracy" 
+                  desc="Our automated systems and expert review process ensure zero-error payroll processing."
+                />
+                <FeatureItem 
+                  title="Data Security" 
+                  desc="Enterprise-grade security protocols to protect your sensitive employee and financial data."
+                />
+                <FeatureItem 
+                  title="Dedicated Support" 
+                  desc="A dedicated account manager for your business to resolve queries instantly."
+                />
+              </div>
+            </div>
+            <div className="relative">
+              <div className="bg-slate-800 p-8 rounded-3xl border border-slate-700 shadow-2xl">
+                <blockquote className="text-xl md:text-2xl font-medium leading-relaxed mb-6">
+                  "Partnering with HSV Group transformed our HR operations. We reduced our administrative overhead by 40% and improved compliance significantly."
+                </blockquote>
+                <div className="flex items-center gap-4">
+                  <div className="h-12 w-12 rounded-full bg-teal-500 flex items-center justify-center font-bold text-lg">S</div>
+                  <div>
+                    <div className="font-bold">Sarah Jenkins</div>
+                    <div className="text-teal-400 text-sm">VP of Operations, TechCorp</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* CONTACT SECTION */}
+      <section id="contact" className="py-24 bg-slate-50">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="grid lg:grid-cols-2 gap-12 lg:gap-24">
+            <div>
+              <h2 className="text-4xl font-bold font-display text-slate-900 mb-6">Ready to streamline your HR?</h2>
+              <p className="text-lg text-slate-600 mb-8">
+                Get a customized quote for your business. Our team of experts will analyze your requirements and propose the best solution.
+              </p>
+              
+              <div className="space-y-6">
+                <div className="flex items-start gap-4">
+                  <div className="h-10 w-10 rounded-full bg-primary/10 flex items-center justify-center text-primary mt-1">
+                    <CheckCircle2 className="w-5 h-5" />
+                  </div>
+                  <div>
+                    <h4 className="font-bold text-slate-900">Free Consultation</h4>
+                    <p className="text-slate-600">No obligation discussion about your current challenges.</p>
+                  </div>
+                </div>
+                <div className="flex items-start gap-4">
+                  <div className="h-10 w-10 rounded-full bg-primary/10 flex items-center justify-center text-primary mt-1">
+                    <CheckCircle2 className="w-5 h-5" />
+                  </div>
+                  <div>
+                    <h4 className="font-bold text-slate-900">Custom Implementation</h4>
+                    <p className="text-slate-600">Tailored setup that fits your specific business workflows.</p>
+                  </div>
+                </div>
+                <div className="flex items-start gap-4">
+                  <div className="h-10 w-10 rounded-full bg-primary/10 flex items-center justify-center text-primary mt-1">
+                    <CheckCircle2 className="w-5 h-5" />
+                  </div>
+                  <div>
+                    <h4 className="font-bold text-slate-900">Seamless Migration</h4>
+                    <p className="text-slate-600">We handle the data transfer from your existing systems.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div ref={contactRef}>
+              <ContactForm />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <Footer />
+    </div>
+  );
+}
+
+function StatsCard({ icon, value, suffix, label }: { icon: React.ReactNode, value: number, suffix: string, label: string }) {
+  return (
+    <div className="flex flex-col items-center text-center p-4">
+      <div className="mb-3 text-primary bg-primary/5 p-3 rounded-full">{icon}</div>
+      <CountUp end={value} suffix={suffix} />
+      <div className="text-sm font-medium text-slate-500 mt-1">{label}</div>
+    </div>
+  );
+}
+
+function ServiceCard({ icon, title, description }: { icon: React.ReactNode, title: string, description: string }) {
+  return (
+    <motion.div 
+      variants={fadeIn}
+      className="bg-white p-8 rounded-2xl shadow-lg shadow-slate-200/50 border border-slate-100 hover:border-primary/20 hover:shadow-xl transition-all duration-300 group"
+    >
+      <div className="h-14 w-14 rounded-xl bg-gradient-brand flex items-center justify-center text-white mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg shadow-primary/25">
+        <div className="w-7 h-7">{icon}</div>
+      </div>
+      <h3 className="text-xl font-bold font-display text-slate-900 mb-3">{title}</h3>
+      <p className="text-slate-600 leading-relaxed">{description}</p>
+      <div className="mt-6 flex items-center text-primary font-semibold text-sm group-hover:gap-2 transition-all">
+        Learn more <ArrowRight className="w-4 h-4 ml-1" />
+      </div>
+    </motion.div>
+  );
+}
+
+function FeatureItem({ title, desc }: { title: string, desc: string }) {
+  return (
+    <div className="flex gap-4">
+      <div className="h-6 w-6 rounded-full bg-teal-500/20 flex items-center justify-center mt-1 shrink-0">
+        <div className="h-2.5 w-2.5 rounded-full bg-teal-400"></div>
+      </div>
+      <div>
+        <h4 className="font-bold text-lg mb-1">{title}</h4>
+        <p className="text-slate-400 leading-relaxed">{desc}</p>
+      </div>
+    </div>
+  );
+}
