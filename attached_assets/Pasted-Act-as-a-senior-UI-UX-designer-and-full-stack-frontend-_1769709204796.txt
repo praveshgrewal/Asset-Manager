@@ -1,0 +1,185 @@
+Act as a senior UI/UX designer and full-stack frontend engineer.
+Build a modern, premium, enterprise-grade website for a company named:
+
+HSV Group – HR & Payroll Services
+
+I will upload the official logo image, and you must:
+
+Use it in the navbar
+
+Use it as the footer logo
+
+Generate a favicon from the same logo
+
+🎯 Website Goal
+
+Create a trust-driven, conversion-focused SaaS-style website similar to services.paysquare.com but with significantly better UI/UX, spacing, typography, animations, and responsiveness.
+
+🧱 Tech Stack (Mandatory)
+
+Framework: Next.js (React)
+
+Styling: Tailwind CSS
+
+Animations: Framer Motion
+
+Icons: Lucide / Heroicons
+
+Forms: React Hook Form
+
+SEO: Meta tags, Open Graph, fast loading
+
+🎨 Branding & Visual Style
+
+Use the HSV Group logo colors (teal + blue tones)
+
+Clean white background
+
+Modern SaaS typography
+
+Rounded cards, soft shadows
+
+Professional enterprise look (HR / Payroll / Compliance)
+
+🧭 Navigation (Exact Order)
+
+Create a sticky navbar with smooth scrolling and active states:
+
+About Us
+
+Clients
+
+Services
+
+Testimonial
+
+Contact Us
+
+👉 Add a primary CTA button on the right:
+“Request a Demo”
+
+Mobile:
+
+Hamburger menu
+
+Slide-in animation
+
+CTA visible inside menu
+
+🏠 Home Page Sections
+1️⃣ Hero Section
+
+Headline: Benefit-driven (accuracy, compliance, automation)
+
+Sub-headline explaining payroll & HR outsourcing
+
+Primary CTA: Request a Demo
+
+Secondary CTA: Talk to an Expert
+
+Abstract illustration or subtle animated graphic
+
+2️⃣ Trust & Stats
+
+Years of Experience
+
+Payrolls Processed
+
+Clients Served
+
+Animated counters
+
+3️⃣ Clients Section
+
+Client logos grid / slider
+
+Clean, grayscale → color on hover
+
+4️⃣ Services Section
+
+Display services as cards:
+
+Payroll Outsourcing
+
+HR Management
+
+Compliance & Statutory Services
+
+Employer of Record (EOR)
+
+Employee Self-Service (ESS)
+
+5️⃣ Why HSV Group
+
+Accuracy & Automation
+
+Data Security
+
+Compliance Expertise
+
+Dedicated Support
+
+6️⃣ Testimonials
+
+Card-based testimonials
+
+Star ratings
+
+Smooth slider animation
+
+7️⃣ Contact / CTA Section
+
+Modern form
+
+Fields: Name, Company, Email, Phone, Employees Count
+
+Validation + success animation
+
+📄 Inner Pages
+About Us
+
+Company overview
+
+Mission & vision
+
+Timeline / milestones
+
+Services
+
+Detailed service breakdown
+
+Tabs or accordion UI
+
+Contact Us
+
+Contact form
+
+Business details
+
+Embedded map (placeholder)
+
+⚡ UX Enhancements
+
+Smooth scroll animations
+
+Hover micro-interactions
+
+Lazy loading
+
+Sticky navbar with blur on scroll
+
+🚀 Output Expectations
+
+Production-ready Next.js project
+
+Clean folder structure
+
+Reusable components
+
+Logo properly optimized
+
+Favicon generated from logo
+
+Easy branding customization
+
+Build this as a real enterprise website, not a demo.
