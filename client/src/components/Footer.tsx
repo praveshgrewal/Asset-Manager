@@ -8,8 +8,8 @@ export function Footer() {
           {/* Company Info */}
           <div>
             <div className="flex items-center gap-2 mb-6">
-              <div className="h-8 w-8 bg-gradient-to-r from-teal-500 to-blue-500 rounded-lg flex items-center justify-center font-bold">H</div>
-              <span className="text-xl font-bold font-display">HSV Group</span>
+              <div className="h-10 w-10 bg-gradient-to-r from-teal-500 to-blue-500 rounded-lg flex items-center justify-center font-bold">H</div>
+              <span className="text-2xl font-extrabold font-display">HSV Group</span>
             </div>
             <p className="text-slate-400 mb-6 leading-relaxed">
               Leading provider of payroll outsourcing, HR management, and compliance solutions. We help businesses streamline operations and focus on growth.

@@ -54,7 +54,7 @@ export function Navbar() {
               </div>
               {/* If real logo exists: <img src={hsvLogo} alt="HSV Group" className="h-10 w-auto" /> */}
             </div>
-            <span className={cn("text-xl font-bold font-display tracking-tight text-gray-900", isScrolled ? "text-gray-900" : "text-gray-900")}>
+            <span className={cn("text-2xl font-extrabold font-display tracking-tight text-gray-900", isScrolled ? "text-gray-900" : "text-gray-900")}>
               HSV Group
             </span>
           </Link>
