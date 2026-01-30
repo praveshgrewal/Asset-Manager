@@ -8,7 +8,7 @@ export function Footer() {
           {/* Company Info */}
           <div>
             <div className="flex items-center gap-2 mb-6">
-              <div className="h-10 w-10 bg-gradient-to-r from-teal-500 to-blue-500 rounded-lg flex items-center justify-center font-bold">H</div>
+              <img src="/images/hsv-logo.png" alt="HSV Group" className="h-12 w-auto" />
               <span className="text-2xl font-extrabold font-display">HSV Group</span>
             </div>
             <p className="text-slate-400 mb-6 leading-relaxed">

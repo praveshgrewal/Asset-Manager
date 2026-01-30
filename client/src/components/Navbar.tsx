@@ -47,12 +47,8 @@ export function Navbar() {
         <div className="flex items-center justify-between">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2 group">
-            <div className="relative overflow-hidden rounded-lg">
-              {/* Fallback for logo if image fails, or use actual image */}
-              <div className="h-10 w-10 bg-gradient-brand flex items-center justify-center text-white font-bold text-xl rounded-lg group-hover:scale-105 transition-transform">
-                H
-              </div>
-              {/* If real logo exists: <img src={hsvLogo} alt="HSV Group" className="h-10 w-auto" /> */}
+            <div className="relative overflow-hidden">
+              <img src="/images/hsv-logo.png" alt="HSV Group" className="h-12 w-auto group-hover:scale-105 transition-transform" />
             </div>
             <span className={cn("text-2xl font-extrabold font-display tracking-tight text-gray-900", isScrolled ? "text-gray-900" : "text-gray-900")}>
               HSV Group
