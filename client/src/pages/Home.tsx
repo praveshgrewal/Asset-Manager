@@ -120,8 +120,8 @@ export default function Home() {
               {/* Main Logo Image in Hero Section */}
               <div className="relative z-20 mb-12 transform rotate-[-1deg] hover:rotate-0 transition-transform duration-500">
                 <img 
-                  src="/images/hsv-logo.jpg" 
-                  alt="HSV Group Logo" 
+                  src="/images/hsv-logo.png" 
+                  alt="Bonded Works Logo" 
                   className="w-full max-w-sm mx-auto rounded-3xl shadow-2xl border border-white/20"
                 />
               </div>
@@ -265,7 +265,7 @@ export default function Home() {
         <div className="container mx-auto px-4 md:px-6 relative z-10">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div>
-              <h2 className="text-3xl md:text-4xl font-bold font-display mb-6">Why Choose HSV Group?</h2>
+              <h2 className="text-3xl md:text-4xl font-bold font-display mb-6">Why Choose Bonded Works?</h2>
               <div className="space-y-8">
                 <FeatureItem 
                   title="Unmatched Accuracy" 
@@ -284,7 +284,7 @@ export default function Home() {
             <div className="relative">
               <div className="bg-slate-800 p-8 rounded-3xl border border-slate-700 shadow-2xl">
                 <blockquote className="text-xl md:text-2xl font-medium leading-relaxed mb-6">
-                  "Partnering with HSV Group transformed our HR operations. We reduced our administrative overhead by 40% and improved compliance significantly."
+                  "Partnering with Bonded Works transformed our HR operations. We reduced our administrative overhead by 40% and improved compliance significantly."
                 </blockquote>
                 <div className="flex items-center gap-4">
                   <div className="h-12 w-12 rounded-full bg-teal-500 flex items-center justify-center font-bold text-lg">S</div>
