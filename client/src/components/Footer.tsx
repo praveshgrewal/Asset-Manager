@@ -8,11 +8,11 @@ export function Footer() {
           {/* Company Info */}
           <div>
             <div className="flex items-center gap-2 mb-6">
-              <img src="/images/hsv-logo.png" alt="HSV Group" className="h-12 w-auto" />
+              <img src="/images/hsv-logo.png" alt="Bonded Works" className="h-12 w-auto" />
               <span className="text-2xl font-extrabold font-display">Bonded Works</span>
             </div>
             <p className="text-slate-400 mb-6 leading-relaxed">
-              Leading provider of payroll outsourcing, HR management, and compliance solutions. We help businesses streamline operations and focus on growth.
+              Delivering expert payroll, HR management, and compliance solutions — we automate your processes so you can focus on scaling.
             </p>
             <div className="flex gap-4">
               <SocialLink icon={<Linkedin className="w-5 h-5" />} href="#" />
@@ -55,7 +55,7 @@ export function Footer() {
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="w-5 h-5 text-teal-500 shrink-0" />
-                <a href="tel:+1234567890" className="hover:text-white transition-colors">+1 (555) 123-4567</a>
+                <a href="tel:9873996785" className="hover:text-white transition-colors">9873996785</a>
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="w-5 h-5 text-teal-500 shrink-0" />

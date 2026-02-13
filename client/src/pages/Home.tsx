@@ -87,10 +87,10 @@ export default function Home() {
                   <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
                   <span className="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
                 </span>
-                Trusted by 500+ Enterprises
+                Trusted by 100+ Enterprises
               </div>
               <h1 className="text-4xl md:text-6xl font-bold font-display leading-[1.1] mb-6 text-slate-900">
-                Accuracy, Compliance, & <span className="text-gradient">Peace of Mind</span> for Your Business
+                Accuracy, Compliance, & <span className="text-gradient">Automation</span> for Your Business
               </h1>
               <p className="text-lg md:text-xl text-slate-600 mb-8 leading-relaxed">
                 Streamline your HR and Payroll processes with our enterprise-grade outsourcing solutions. We handle the complexities so you can focus on growth.
@@ -209,7 +209,7 @@ export default function Home() {
             <ServiceCard 
               icon={<TrendingUp />} 
               title="Payroll Outsourcing" 
-              description="End-to-end payroll processing with 100% accuracy. We handle calculations, tax deductions, and disbursements."
+              description="End-to-end automated payroll processing with 100% accuracy. We handle calculations, tax deductions, disbursements, and more to save your time and effort."
             />
             <ServiceCard 
               icon={<Users />} 
@@ -220,11 +220,6 @@ export default function Home() {
               icon={<ShieldCheck />} 
               title="Statutory Compliance" 
               description="Navigate complex labor laws with ease. We ensure your business remains compliant with all local regulations."
-            />
-            <ServiceCard 
-              icon={<Building2 />} 
-              title="EOR Solutions" 
-              description="Expand your business globally without establishing legal entities. We act as the Employer of Record."
             />
             <ServiceCard 
               icon={<FileText />} 
@@ -247,12 +242,24 @@ export default function Home() {
             <h2 className="text-2xl font-bold font-display text-slate-900">Trusted by Market Leaders</h2>
           </div>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 items-center opacity-70 grayscale hover:grayscale-0 transition-all duration-500">
-            {/* Logo Placeholders - In production these would be SVGs/Images */}
-            {[1, 2, 3, 4, 5, 6].map((i) => (
-              <div key={i} className="h-12 bg-slate-100 rounded flex items-center justify-center text-slate-400 font-bold hover:bg-slate-200 transition-colors">
-                CLIENT LOGO {i}
-              </div>
-            ))}
+            <div className="h-16 flex items-center justify-center p-2">
+              <img src="https://images.velog.io/images/cromacampus2019/profile/13648330-c3ed-47f1-9031-f80aa83b8b4a/Croma-Campus-Social-Media-Work%20(1).png" alt="Croma Campus" className="max-h-full max-w-full object-contain" />
+            </div>
+            <div className="h-16 flex items-center justify-center p-2">
+              <img src="https://static.wixstatic.com/media/ca476c_9535369b0e4e490b86fdc760eb993ccf~mv2.jpg" alt="ABGyan Overseas" className="max-h-full max-w-full object-contain" />
+            </div>
+            <div className="h-16 flex items-center justify-center p-2">
+              <img src="https://yt3.googleusercontent.com/rPf2xMdTh4GbNpWCnKAUFHtJRuGEBC6w7JegQeWGkQo9BxHbLt7vI206YwBdtIAAzeqRR2mHe6g=s900-c-k-c0x00ffffff-no-rj" alt="TechPratham" className="max-h-full max-w-full object-contain" />
+            </div>
+            <div className="h-16 flex items-center justify-center p-2">
+              <img src="https://xapotechsystems.com/images/xpotechsysytem.png" alt="XepoTech" className="max-h-full max-w-full object-contain" />
+            </div>
+            <div className="h-12 bg-slate-100 rounded flex items-center justify-center text-slate-400 font-bold hover:bg-slate-200 transition-colors">
+              CLIENT LOGO 5
+            </div>
+            <div className="h-12 bg-slate-100 rounded flex items-center justify-center text-slate-400 font-bold hover:bg-slate-200 transition-colors">
+              CLIENT LOGO 6
+            </div>
           </div>
         </div>
       </section>
@@ -268,12 +275,16 @@ export default function Home() {
               <h2 className="text-3xl md:text-4xl font-bold font-display mb-6">Why Choose Bonded Works?</h2>
               <div className="space-y-8">
                 <FeatureItem 
-                  title="Unmatched Accuracy" 
+                  title="Accuracy & Automation" 
                   desc="Our automated systems and expert review process ensure zero-error payroll processing."
                 />
                 <FeatureItem 
                   title="Data Security" 
                   desc="Enterprise-grade security protocols to protect your sensitive employee and financial data."
+                />
+                <FeatureItem 
+                  title="Compliance Expertise" 
+                  desc="Stay ahead of regulatory changes with our deep expertise in statutory compliance."
                 />
                 <FeatureItem 
                   title="Dedicated Support" 
