@@ -243,16 +243,16 @@ export default function Home() {
           </div>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 items-center opacity-70 grayscale hover:grayscale-0 transition-all duration-500">
             <div className="h-16 flex items-center justify-center p-2">
-              <img src="https://images.velog.io/images/cromacampus2019/profile/13648330-c3ed-47f1-9031-f80aa83b8b4a/Croma-Campus-Social-Media-Work%20(1).png" alt="Croma Campus" className="max-h-full max-w-full object-contain" />
+              <img src="/images/clients/croma-campus.png" alt="Croma Campus" className="max-h-full max-w-full object-contain" />
             </div>
             <div className="h-16 flex items-center justify-center p-2">
-              <img src="https://static.wixstatic.com/media/ca476c_9535369b0e4e490b86fdc760eb993ccf~mv2.jpg" alt="ABGyan Overseas" className="max-h-full max-w-full object-contain" />
+              <img src="/images/clients/abgyan-overseas.png" alt="ABGyan Overseas" className="max-h-full max-w-full object-contain" />
             </div>
             <div className="h-16 flex items-center justify-center p-2">
               <img src="https://yt3.googleusercontent.com/rPf2xMdTh4GbNpWCnKAUFHtJRuGEBC6w7JegQeWGkQo9BxHbLt7vI206YwBdtIAAzeqRR2mHe6g=s900-c-k-c0x00ffffff-no-rj" alt="TechPratham" className="max-h-full max-w-full object-contain" />
             </div>
             <div className="h-16 flex items-center justify-center p-2">
-              <img src="https://xapotechsystems.com/images/xpotechsysytem.png" alt="XepoTech" className="max-h-full max-w-full object-contain" />
+              <img src="/images/clients/xepotech.png" alt="XepoTech" className="max-h-full max-w-full object-contain" />
             </div>
             <div className="h-12 bg-slate-100 rounded flex items-center justify-center text-slate-400 font-bold hover:bg-slate-200 transition-colors">
               CLIENT LOGO 5
