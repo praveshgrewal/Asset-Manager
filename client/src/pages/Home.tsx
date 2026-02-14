@@ -241,23 +241,23 @@ export default function Home() {
           <div className="text-center mb-12">
             <h2 className="text-2xl font-bold font-display text-slate-900">Trusted by Market Leaders</h2>
           </div>
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 items-center opacity-70 grayscale hover:grayscale-0 transition-all duration-500">
-            <div className="h-16 flex items-center justify-center p-2">
-              <img src="/images/clients/croma-campus.png" alt="Croma Campus" className="max-h-full max-w-full object-contain" />
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-12 items-center">
+            <div className="h-20 flex items-center justify-center p-2 bg-white rounded-xl shadow-sm border border-slate-50">
+              <img src="/images/clients/croma-campus.png" alt="Croma Campus" className="max-h-full max-w-full object-contain filter-none" />
             </div>
-            <div className="h-16 flex items-center justify-center p-2">
-              <img src="/images/clients/abgyan-overseas.png" alt="ABGyan Overseas" className="max-h-full max-w-full object-contain" />
+            <div className="h-20 flex items-center justify-center p-2 bg-white rounded-xl shadow-sm border border-slate-50">
+              <img src="/images/clients/abgyan-overseas.png" alt="ABGyan Overseas" className="max-h-full max-w-full object-contain filter-none" />
             </div>
-            <div className="h-16 flex items-center justify-center p-2">
-              <img src="https://yt3.googleusercontent.com/rPf2xMdTh4GbNpWCnKAUFHtJRuGEBC6w7JegQeWGkQo9BxHbLt7vI206YwBdtIAAzeqRR2mHe6g=s900-c-k-c0x00ffffff-no-rj" alt="TechPratham" className="max-h-full max-w-full object-contain" />
+            <div className="h-20 flex items-center justify-center p-2 bg-white rounded-xl shadow-sm border border-slate-50">
+              <img src="https://yt3.googleusercontent.com/rPf2xMdTh4GbNpWCnKAUFHtJRuGEBC6w7JegQeWGkQo9BxHbLt7vI206YwBdtIAAzeqRR2mHe6g=s900-c-k-c0x00ffffff-no-rj" alt="TechPratham" className="max-h-full max-w-full object-contain filter-none" />
             </div>
-            <div className="h-16 flex items-center justify-center p-2">
-              <img src="/images/clients/xepotech.png" alt="XepoTech" className="max-h-full max-w-full object-contain" />
+            <div className="h-20 flex items-center justify-center p-2 bg-white rounded-xl shadow-sm border border-slate-50">
+              <img src="/images/clients/xepotech.png" alt="XepoTech" className="max-h-full max-w-full object-contain filter-none" />
             </div>
-            <div className="h-12 bg-slate-100 rounded flex items-center justify-center text-slate-400 font-bold hover:bg-slate-200 transition-colors">
+            <div className="h-20 flex items-center justify-center p-2 bg-slate-50 rounded-xl border border-slate-100 text-slate-400 font-bold text-xs text-center">
               CLIENT LOGO 5
             </div>
-            <div className="h-12 bg-slate-100 rounded flex items-center justify-center text-slate-400 font-bold hover:bg-slate-200 transition-colors">
+            <div className="h-20 flex items-center justify-center p-2 bg-slate-50 rounded-xl border border-slate-100 text-slate-400 font-bold text-xs text-center">
               CLIENT LOGO 6
             </div>
           </div>
