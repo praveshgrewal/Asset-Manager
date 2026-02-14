@@ -235,30 +235,40 @@ export default function Home() {
         </div>
       </section>
 
-      {/* CLIENTS / TRUST SECTION */}
-      <section id="clients" className="py-20 bg-white">
+      {/* PARTNERS SECTION */}
+      <section id="clients" className="py-24 bg-slate-50">
         <div className="container mx-auto px-4 md:px-6">
-          <div className="text-center mb-12">
-            <h2 className="text-2xl font-bold font-display text-slate-900">Trusted by Market Leaders</h2>
-          </div>
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-12 items-center">
-            <div className="h-20 flex items-center justify-center p-2 bg-white rounded-xl shadow-sm border border-slate-50">
-              <img src="/images/clients/croma-campus.png" alt="Croma Campus" className="max-h-full max-w-full object-contain filter-none" />
+          <div className="grid lg:grid-cols-2 gap-16 items-center">
+            {/* Logo Grid */}
+            <div className="grid grid-cols-2 gap-4">
+              <div className="h-32 flex items-center justify-center p-6 bg-white rounded-xl shadow-sm border border-slate-100">
+                <img src="/images/clients/croma-campus.png" alt="Croma Campus" className="max-h-full max-w-full object-contain" />
+              </div>
+              <div className="h-32 flex items-center justify-center p-6 bg-white rounded-xl shadow-sm border border-slate-100">
+                <img src="/images/clients/abgyan-overseas.png" alt="ABGyan Overseas" className="max-h-full max-w-full object-contain" />
+              </div>
+              <div className="h-32 flex items-center justify-center p-6 bg-white rounded-xl shadow-sm border border-slate-100">
+                <img src="https://yt3.googleusercontent.com/rPf2xMdTh4GbNpWCnKAUFHtJRuGEBC6w7JegQeWGkQo9BxHbLt7vI206YwBdtIAAzeqRR2mHe6g=s900-c-k-c0x00ffffff-no-rj" alt="TechPratham" className="max-h-full max-w-full object-contain" />
+              </div>
+              <div className="h-32 flex items-center justify-center p-6 bg-white rounded-xl shadow-sm border border-slate-100">
+                <img src="/images/clients/xepotech.png" alt="XepoTech" className="max-h-full max-w-full object-contain" />
+              </div>
             </div>
-            <div className="h-20 flex items-center justify-center p-2 bg-white rounded-xl shadow-sm border border-slate-50">
-              <img src="/images/clients/abgyan-overseas.png" alt="ABGyan Overseas" className="max-h-full max-w-full object-contain filter-none" />
-            </div>
-            <div className="h-20 flex items-center justify-center p-2 bg-white rounded-xl shadow-sm border border-slate-50">
-              <img src="https://yt3.googleusercontent.com/rPf2xMdTh4GbNpWCnKAUFHtJRuGEBC6w7JegQeWGkQo9BxHbLt7vI206YwBdtIAAzeqRR2mHe6g=s900-c-k-c0x00ffffff-no-rj" alt="TechPratham" className="max-h-full max-w-full object-contain filter-none" />
-            </div>
-            <div className="h-20 flex items-center justify-center p-2 bg-white rounded-xl shadow-sm border border-slate-50">
-              <img src="/images/clients/xepotech.png" alt="XepoTech" className="max-h-full max-w-full object-contain filter-none" />
-            </div>
-            <div className="h-20 flex items-center justify-center p-2 bg-slate-50 rounded-xl border border-slate-100 text-slate-400 font-bold text-xs text-center">
-              CLIENT LOGO 5
-            </div>
-            <div className="h-20 flex items-center justify-center p-2 bg-slate-50 rounded-xl border border-slate-100 text-slate-400 font-bold text-xs text-center">
-              CLIENT LOGO 6
+
+            {/* Content */}
+            <div>
+              <h2 className="text-3xl md:text-4xl font-bold font-display text-slate-900 mb-6">Our HRMS Partners</h2>
+              <p className="text-lg text-slate-600 mb-8 leading-relaxed">
+                We are proud to collaborate with leading HR technology and industry partners who strengthen our service ecosystem. Together, we deliver seamless HR, payroll, and compliance excellence for our clients.
+              </p>
+              <Button 
+                variant="outline"
+                onClick={() => document.getElementById('services')?.scrollIntoView({ behavior: 'smooth' })}
+                className="h-12 px-6 rounded-lg border-2 hover:bg-slate-100 text-slate-700 font-semibold flex items-center gap-2 group"
+              >
+                <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+                How it works
+              </Button>
             </div>
           </div>
         </div>
