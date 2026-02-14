@@ -9,7 +9,7 @@ export function Footer() {
           <div>
             <div className="flex items-center gap-2 mb-6">
               <img src="/images/hsv-logo.png" alt="Bonded Works" className="h-12 w-auto" />
-              <span className="text-2xl font-extrabold font-display">Bonded Works</span>
+              <span className="text-2xl font-extrabold font-display">Bondedworks</span>
             </div>
             <p className="text-slate-400 mb-6 leading-relaxed">
               Delivering expert payroll, HR management, and compliance solutions — we automate your processes so you can focus on scaling.
@@ -66,7 +66,7 @@ export function Footer() {
         </div>
 
         <div className="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-slate-500">
-          <p>© {new Date().getFullYear()} Bonded Works. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Bondedworks. All rights reserved.</p>
           <p>Designed for Excellence.</p>
         </div>
       </div>

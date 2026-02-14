@@ -282,7 +282,7 @@ export default function Home() {
         <div className="container mx-auto px-4 md:px-6 relative z-10">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div>
-              <h2 className="text-3xl md:text-4xl font-bold font-display mb-6">Why Choose Bonded Works?</h2>
+              <h2 className="text-3xl md:text-4xl font-bold font-display mb-6">Why Choose Bondedworks?</h2>
               <div className="space-y-8">
                 <FeatureItem 
                   title="Accuracy & Automation" 
@@ -305,7 +305,7 @@ export default function Home() {
             <div className="relative">
               <div className="bg-slate-800 p-8 rounded-3xl border border-slate-700 shadow-2xl">
                 <blockquote className="text-xl md:text-2xl font-medium leading-relaxed mb-6">
-                  "Partnering with Bonded Works transformed our HR operations. We reduced our administrative overhead by 40% and improved compliance significantly."
+                  "Partnering with Bondedworks transformed our HR operations. We reduced our administrative overhead by 40% and improved compliance significantly."
                 </blockquote>
                 <div className="flex items-center gap-4">
                   <div className="h-12 w-12 rounded-full bg-teal-500 flex items-center justify-center font-bold text-lg">S</div>

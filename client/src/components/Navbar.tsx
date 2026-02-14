@@ -62,7 +62,7 @@ export function Navbar() {
               <img src="/images/hsv-logo.png" alt="Bonded Works" className="h-12 w-auto group-hover:scale-105 transition-transform" />
             </div>
             <span className={cn("text-2xl font-extrabold font-display tracking-tight text-gray-900", isScrolled ? "text-gray-900" : "text-gray-900")}>
-              Bonded Works
+              Bondedworks
             </span>
           </Link>
 
