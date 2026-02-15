@@ -5,6 +5,14 @@ import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import hsvLogo from "/images/hsv-logo.jpg";
 
+import { 
+  DropdownMenu, 
+  DropdownMenuContent, 
+  DropdownMenuItem, 
+  DropdownMenuTrigger 
+} from "@/components/ui/dropdown-menu";
+import { MessageSquare } from "lucide-react";
+
 const navItems = [
   { name: "Home", href: "/" },
   { 
@@ -122,10 +130,29 @@ export function Navbar() {
 
           {/* CTA Buttons */}
           <div className="hidden md:flex items-center gap-4">
-            <a href="tel:9873996785" className="flex items-center gap-2 text-sm font-medium text-slate-300 hover:text-white transition-colors">
-              <Phone className="w-4 h-4 text-teal-400" />
-              <span className="font-bold">9873996785</span>
-            </a>
+            <DropdownMenu>
+              <DropdownMenuTrigger asChild>
+                <button className="flex items-center gap-2 text-sm font-medium text-slate-300 hover:text-white transition-colors">
+                  <Phone className="w-4 h-4 text-teal-400" />
+                  <span className="font-bold">Talk to Expert</span>
+                </button>
+              </DropdownMenuTrigger>
+              <DropdownMenuContent align="end" className="bg-slate-800 border-slate-700 text-slate-200 w-48">
+                <DropdownMenuItem asChild className="hover:bg-slate-700 focus:bg-slate-700 cursor-pointer">
+                  <a href="tel:9873996785" className="flex items-center gap-2 w-full p-2">
+                    <Phone className="w-4 h-4 text-teal-400" />
+                    <span>Call Now</span>
+                  </a>
+                </DropdownMenuItem>
+                <DropdownMenuItem asChild className="hover:bg-slate-700 focus:bg-slate-700 cursor-pointer">
+                  <a href="https://wa.me/919873996785" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 w-full p-2">
+                    <MessageSquare className="w-4 h-4 text-green-400" />
+                    <span>WhatsApp</span>
+                  </a>
+                </DropdownMenuItem>
+              </DropdownMenuContent>
+            </DropdownMenu>
+            
             <Button 
               onClick={scrollToContact}
               className="bg-white text-slate-900 hover:bg-slate-100 shadow-lg text-sm font-bold rounded-full px-6 transition-all hover:translate-y-[-1px]"
