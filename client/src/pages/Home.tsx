@@ -210,8 +210,8 @@ export default function Home() {
       <section className="py-12 bg-white border-b border-slate-100">
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
-            <StatsCard icon={<Clock className="w-6 h-6" />} value={15} suffix="+" label="Years Experience" />
-            <StatsCard icon={<Briefcase className="w-6 h-6" />} value={500} suffix="+" label="Enterprise Clients" />
+            <StatsCard icon={<Clock className="w-6 h-6" />} value={7} suffix="+" label="Years Experience" />
+            <StatsCard icon={<Briefcase className="w-6 h-6" />} value={100} suffix="+" label="Enterprise Clients" />
             <StatsCard icon={<FileText className="w-6 h-6" />} value={100} suffix="k+" label="Payrolls/Month" />
             <StatsCard icon={<Award className="w-6 h-6" />} value={99} suffix="%" label="Client Retention" />
           </div>
