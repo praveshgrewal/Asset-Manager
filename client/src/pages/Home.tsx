@@ -270,44 +270,44 @@ export default function Home() {
             <p className="text-lg text-slate-600">Leading enterprises across various sectors trust Bondedworks for their HR and payroll excellence.</p>
           </div>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 items-center">
-            <div className="h-24 flex items-center justify-center p-4 bg-slate-50 rounded-xl border border-slate-100 grayscale hover:grayscale-0 transition-all">
+            <div className="h-24 flex items-center justify-center p-4 bg-slate-50 rounded-xl border border-slate-100 grayscale hover:grayscale-0 transition-all overflow-hidden">
               <img 
                 src="https://www.cromacampus.com/wp-content/uploads/2021/04/croma-logo-1.png" 
                 alt="Croma Campus" 
-                className="max-h-full w-auto object-contain" 
+                className="max-h-full max-w-full w-auto object-contain" 
                 onError={(e) => {
                   const target = e.target as HTMLImageElement;
                   target.src = "https://placehold.co/200x80?text=Croma+Campus";
                 }}
               />
             </div>
-            <div className="h-24 flex items-center justify-center p-4 bg-slate-50 rounded-xl border border-slate-100 grayscale hover:grayscale-0 transition-all">
+            <div className="h-24 flex items-center justify-center p-4 bg-slate-50 rounded-xl border border-slate-100 grayscale hover:grayscale-0 transition-all overflow-hidden">
               <img 
                 src="https://www.abgyan.com/assets/img/logo.png" 
                 alt="ABGyan Overseas" 
-                className="max-h-full w-auto object-contain" 
+                className="max-h-full max-w-full w-auto object-contain" 
                 onError={(e) => {
                   const target = e.target as HTMLImageElement;
                   target.src = "https://placehold.co/200x80?text=ABGyan";
                 }}
               />
             </div>
-            <div className="h-24 flex items-center justify-center p-4 bg-slate-50 rounded-xl border border-slate-100 grayscale hover:grayscale-0 transition-all">
+            <div className="h-24 flex items-center justify-center p-4 bg-slate-50 rounded-xl border border-slate-100 grayscale hover:grayscale-0 transition-all overflow-hidden">
               <img 
                 src="https://yt3.googleusercontent.com/rPf2xMdTh4GbNpWCnKAUFHtJRuGEBC6w7JegQeWGkQo9BxHbLt7vI206YwBdtIAAzeqRR2mHe6g=s900-c-k-c0x00ffffff-no-rj" 
                 alt="TechPratham" 
-                className="max-h-full w-auto object-contain" 
+                className="max-h-full max-w-full w-auto object-contain" 
                 onError={(e) => {
                   const target = e.target as HTMLImageElement;
                   target.src = "https://placehold.co/200x80?text=TechPratham";
                 }}
               />
             </div>
-            <div className="h-24 flex items-center justify-center p-4 bg-slate-50 rounded-xl border border-slate-100 grayscale hover:grayscale-0 transition-all">
+            <div className="h-24 flex items-center justify-center p-4 bg-slate-50 rounded-xl border border-slate-100 grayscale hover:grayscale-0 transition-all overflow-hidden">
               <img 
                 src="https://xepotech.com/wp-content/uploads/2021/01/xepotech-logo-1.png" 
                 alt="XepoTech" 
-                className="max-h-full w-auto object-contain" 
+                className="max-h-full max-w-full w-auto object-contain" 
                 onError={(e) => {
                   const target = e.target as HTMLImageElement;
                   target.src = "https://placehold.co/200x80?text=XepoTech";
@@ -328,35 +328,34 @@ export default function Home() {
       <section id="partners" className="py-24 bg-slate-50">
         <div className="container mx-auto px-4 md:px-6">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
-            {/* Logo Grid */}
             <div className="grid grid-cols-2 gap-4">
-              <div className="h-32 flex items-center justify-center p-6 bg-white rounded-xl shadow-sm border border-slate-100">
+              <div className="h-32 flex items-center justify-center p-6 bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden">
                 <img 
                   src="https://static.keka.com/rebrand/img/keka-logo-dark.svg" 
                   alt="Keka" 
-                  className="max-h-full w-auto object-contain" 
+                  className="max-h-full max-w-full w-auto object-contain" 
                   onError={(e) => {
                     const target = e.target as HTMLImageElement;
                     target.src = "https://placehold.co/200x80?text=Keka";
                   }}
                 />
               </div>
-              <div className="h-32 flex items-center justify-center p-6 bg-white rounded-xl shadow-sm border border-slate-100">
+              <div className="h-32 flex items-center justify-center p-6 bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden">
                 <img 
                   src="https://www.zoho.com/sites/default/files/zoho-logo-web.png" 
                   alt="Zoho" 
-                  className="max-h-full w-auto object-contain" 
+                  className="max-h-full max-w-full w-auto object-contain" 
                   onError={(e) => {
                     const target = e.target as HTMLImageElement;
                     target.src = "https://placehold.co/200x80?text=Zoho";
                   }}
                 />
               </div>
-              <div className="h-32 flex items-center justify-center p-6 bg-white rounded-xl shadow-sm border border-slate-100">
+              <div className="h-32 flex items-center justify-center p-6 bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden">
                 <img 
                   src="https://www.myndsol.com/wp-content/uploads/2021/03/mynd-logo.png" 
                   alt="MYND" 
-                  className="max-h-full w-auto object-contain" 
+                  className="max-h-full max-w-full w-auto object-contain" 
                   style={{ filter: "brightness(0.8)" }}
                   onError={(e) => {
                     const target = e.target as HTMLImageElement;
@@ -364,11 +363,11 @@ export default function Home() {
                   }}
                 />
               </div>
-              <div className="h-32 flex items-center justify-center p-6 bg-white rounded-xl shadow-sm border border-slate-100">
+              <div className="h-32 flex items-center justify-center p-6 bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden">
                 <img 
                   src="https://www.adrenalin.com/wp-content/uploads/2021/03/Adrenalin-Logo.png" 
                   alt="Adrenalin" 
-                  className="max-h-full w-auto object-contain" 
+                  className="max-h-full max-w-full w-auto object-contain" 
                   onError={(e) => {
                     const target = e.target as HTMLImageElement;
                     target.src = "https://placehold.co/200x80?text=Adrenalin";
