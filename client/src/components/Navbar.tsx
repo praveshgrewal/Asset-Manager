@@ -7,7 +7,6 @@ import hsvLogo from "/images/hsv-logo.jpg";
 
 const navItems = [
   { name: "Home", href: "/" },
-  { name: "About Us", href: "/#about" },
   { 
     name: "Services", 
     href: "/#services",
@@ -19,14 +18,23 @@ const navItems = [
       { name: "Employee Self-Service", href: "/#services" },
     ]
   },
-  { name: "Clients", href: "/#clients" },
-  { name: "Testimonials", href: "/#testimonials" },
+  { 
+    name: "Resources", 
+    href: "#",
+    dropdown: [
+      { name: "Case Studies", href: "#" },
+      { name: "Blog", href: "#" },
+      { name: "Compliance Guide", href: "#" },
+    ]
+  },
+  { name: "About us", href: "/#about" },
+  { name: "Contact", href: "/#contact" },
 ];
 
 export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const [servicesDropdownOpen, setServicesDropdownOpen] = useState(false);
+  const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
   const [location] = useLocation();
 
   useEffect(() => {
@@ -50,8 +58,8 @@ export function Navbar() {
       className={cn(
         "fixed top-0 left-0 right-0 z-50 transition-all duration-300 border-b border-transparent",
         isScrolled
-          ? "bg-white/90 backdrop-blur-md shadow-sm border-gray-100 py-3"
-          : "bg-transparent py-5"
+          ? "bg-slate-900/95 backdrop-blur-md shadow-lg border-slate-800 py-3"
+          : "bg-slate-900 py-5"
       )}
     >
       <div className="container mx-auto px-4 md:px-6">
@@ -59,9 +67,9 @@ export function Navbar() {
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2 group">
             <div className="relative overflow-hidden">
-              <img src="/images/hsv-logo.png" alt="Bonded Works" className="h-12 w-auto group-hover:scale-105 transition-transform" />
+              <img src="/images/hsv-logo.png" alt="Bondedworks" className="h-10 w-auto group-hover:scale-105 transition-transform brightness-0 invert" />
             </div>
-            <span className={cn("text-2xl font-extrabold font-display tracking-tight text-gray-900", isScrolled ? "text-gray-900" : "text-gray-900")}>
+            <span className={cn("text-2xl font-extrabold font-display tracking-tight text-white")}>
               Bondedworks
             </span>
           </Link>
@@ -69,36 +77,41 @@ export function Navbar() {
           {/* Desktop Nav */}
           <div className="hidden md:flex items-center gap-8">
             {navItems.map((item) => (
-              <div key={item.name} className="relative group/item">
+              <div 
+                key={item.name} 
+                className="relative group/item"
+                onMouseEnter={() => item.dropdown && setActiveDropdown(item.name)}
+                onMouseLeave={() => setActiveDropdown(null)}
+              >
                 {item.dropdown ? (
-                  <button 
-                    onMouseEnter={() => setServicesDropdownOpen(true)}
-                    onMouseLeave={() => setServicesDropdownOpen(false)}
-                    className="flex items-center gap-1 text-sm font-medium text-gray-600 hover:text-primary transition-colors py-2"
-                  >
-                    {item.name}
-                    <svg className={cn("w-4 h-4 transition-transform", servicesDropdownOpen && "rotate-180")} viewBox="0 0 20 20" fill="currentColor">
-                      <path fillRule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clipRule="evenodd" />
-                    </svg>
+                  <div className="relative">
+                    <button 
+                      className="flex items-center gap-1 text-sm font-medium text-slate-300 hover:text-white transition-colors py-2"
+                    >
+                      {item.name}
+                      <svg className={cn("w-4 h-4 transition-transform", activeDropdown === item.name && "rotate-180")} viewBox="0 0 20 20" fill="currentColor">
+                        <path fillRule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clipRule="evenodd" />
+                      </svg>
+                    </button>
                     
-                    {servicesDropdownOpen && (
-                      <div className="absolute top-full left-0 w-56 bg-white shadow-xl rounded-xl border border-gray-100 py-2 mt-0 animate-in fade-in slide-in-from-top-2">
+                    {activeDropdown === item.name && (
+                      <div className="absolute top-full left-0 w-56 bg-slate-800 shadow-2xl rounded-xl border border-slate-700 py-2 mt-0 animate-in fade-in slide-in-from-top-2">
                         {item.dropdown.map((subItem) => (
                           <a
                             key={subItem.name}
                             href={subItem.href}
-                            className="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50 hover:text-primary transition-colors"
+                            className="block px-4 py-2 text-sm text-slate-300 hover:bg-slate-700 hover:text-white transition-colors"
                           >
                             {subItem.name}
                           </a>
                         ))}
                       </div>
                     )}
-                  </button>
+                  </div>
                 ) : (
                   <a
                     href={item.href}
-                    className="text-sm font-medium text-gray-600 hover:text-primary transition-colors relative after:content-[''] after:absolute after:left-0 after:bottom-[-4px] after:w-0 after:h-0.5 after:bg-primary after:transition-all hover:after:w-full"
+                    className="text-sm font-medium text-slate-300 hover:text-white transition-colors relative after:content-[''] after:absolute after:left-0 after:bottom-[-4px] after:w-0 after:h-0.5 after:bg-white after:transition-all hover:after:w-full"
                   >
                     {item.name}
                   </a>
@@ -109,13 +122,13 @@ export function Navbar() {
 
           {/* CTA Buttons */}
           <div className="hidden md:flex items-center gap-4">
-            <a href="tel:9873996785" className="flex items-center gap-2 text-sm font-medium text-gray-600 hover:text-primary transition-colors">
-              <Phone className="w-4 h-4 text-primary" />
+            <a href="tel:9873996785" className="flex items-center gap-2 text-sm font-medium text-slate-300 hover:text-white transition-colors">
+              <Phone className="w-4 h-4 text-teal-400" />
               <span className="font-bold">9873996785</span>
             </a>
             <Button 
               onClick={scrollToContact}
-              className="bg-gradient-brand hover:opacity-90 shadow-lg shadow-primary/20 text-white rounded-full px-6 transition-all hover:translate-y-[-1px]"
+              className="bg-white text-slate-900 hover:bg-slate-100 shadow-lg text-sm font-bold rounded-full px-6 transition-all hover:translate-y-[-1px]"
             >
               Request a Demo
             </Button>
