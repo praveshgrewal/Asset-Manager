@@ -100,7 +100,7 @@ export function ContactForm() {
             control={form.control}
             name="employeesCount"
             render={({ field }) => (
-              <FormItem>
+              <FormItem className="relative">
                 <FormLabel>Number of Employees</FormLabel>
                 <Select onValueChange={field.onChange} defaultValue={field.value}>
                   <FormControl>
@@ -108,7 +108,7 @@ export function ContactForm() {
                       <SelectValue placeholder="Select company size" />
                     </SelectTrigger>
                   </FormControl>
-                  <SelectContent className="z-[110]">
+                  <SelectContent className="z-[1000] bg-white border shadow-xl">
                     <SelectItem value="1-10">1-10 employees</SelectItem>
                     <SelectItem value="11-50">11-50 employees</SelectItem>
                     <SelectItem value="51-200">51-200 employees</SelectItem>
