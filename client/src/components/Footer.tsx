@@ -28,8 +28,8 @@ export function Footer() {
               <li><a href="#" className="hover:text-teal-400 transition-colors">Payroll Outsourcing</a></li>
               <li><a href="#" className="hover:text-teal-400 transition-colors">HR Management</a></li>
               <li><a href="#" className="hover:text-teal-400 transition-colors">Statutory Compliance</a></li>
-              <li><a href="#" className="hover:text-teal-400 transition-colors">EOR Solutions</a></li>
               <li><a href="#" className="hover:text-teal-400 transition-colors">Staffing Services</a></li>
+              <li><a href="#" className="hover:text-teal-400 transition-colors">Employee Self-Service</a></li>
             </ul>
           </div>
 
