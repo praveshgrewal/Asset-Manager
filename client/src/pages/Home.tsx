@@ -331,7 +331,7 @@ export default function Home() {
             <div className="grid grid-cols-2 gap-4">
               <div className="h-32 flex items-center justify-center p-6 bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden">
                 <img 
-                  src="https://logos-world.net/wp-content/uploads/2021/02/Keka-Logo.png" 
+                  src="/images/keka.png" 
                   alt="Keka" 
                   className="max-h-full max-w-full w-auto object-contain" 
                   onError={(e) => {
@@ -342,7 +342,7 @@ export default function Home() {
               </div>
               <div className="h-32 flex items-center justify-center p-6 bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden">
                 <img 
-                  src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Zoho_logo.svg/2560px-Zoho_logo.svg.png" 
+                  src="/images/zoho.png" 
                   alt="Zoho" 
                   className="max-h-full max-w-full w-auto object-contain" 
                   onError={(e) => {
@@ -353,7 +353,7 @@ export default function Home() {
               </div>
               <div className="h-32 flex items-center justify-center p-6 bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden">
                 <img 
-                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6_SR6_RE_v_XQ6X_Z6X6X_Z6X6X_Z6X6X_A&s" 
+                  src="/images/mynd.png" 
                   alt="MYND" 
                   className="max-h-full max-w-full w-auto object-contain" 
                   onError={(e) => {
@@ -364,7 +364,7 @@ export default function Home() {
               </div>
               <div className="h-32 flex items-center justify-center p-6 bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden">
                 <img 
-                  src="https://www.adrenalin.com/wp-content/uploads/2021/03/Adrenalin-Logo.png" 
+                  src="/images/adrenalin.png" 
                   alt="Adrenalin" 
                   className="max-h-full max-w-full w-auto object-contain" 
                   onError={(e) => {
