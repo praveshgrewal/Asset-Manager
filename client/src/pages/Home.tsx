@@ -4,6 +4,12 @@ import { Footer } from "@/components/Footer";
 import { ContactForm } from "@/components/ContactForm";
 import { Button } from "@/components/ui/button";
 import { 
+  DropdownMenu, 
+  DropdownMenuContent, 
+  DropdownMenuItem, 
+  DropdownMenuTrigger 
+} from "@/components/ui/dropdown-menu";
+import { 
   CheckCircle2, 
   Users, 
   Building2, 
@@ -13,7 +19,9 @@ import {
   TrendingUp,
   Award,
   Clock,
-  Briefcase
+  Briefcase,
+  MessageSquare,
+  Phone
 } from "lucide-react";
 import { useInView } from "react-intersection-observer";
 import { useState, useEffect } from "react";
@@ -102,12 +110,31 @@ export default function Home() {
                 >
                   Request a Demo
                 </Button>
-                <Button 
-                  variant="outline"
-                  className="h-14 px-8 text-lg rounded-full border-2 hover:bg-slate-50 text-slate-700"
-                >
-                  Talk to an Expert
-                </Button>
+                <DropdownMenu>
+                  <DropdownMenuTrigger asChild>
+                    <Button 
+                      variant="outline"
+                      className="h-14 px-8 text-lg rounded-full border-2 hover:bg-slate-50 text-slate-700 flex items-center gap-2"
+                    >
+                      <Phone className="w-5 h-5 text-primary" />
+                      Talk to an Expert
+                    </Button>
+                  </DropdownMenuTrigger>
+                  <DropdownMenuContent align="start" className="bg-slate-800 border-slate-700 text-slate-200 w-48 mt-2">
+                    <DropdownMenuItem asChild className="hover:bg-slate-700 focus:bg-slate-700 cursor-pointer">
+                      <a href="tel:9873996785" className="flex items-center gap-2 w-full p-3">
+                        <Phone className="w-4 h-4 text-teal-400" />
+                        <span className="font-medium">Call Now</span>
+                      </a>
+                    </DropdownMenuItem>
+                    <DropdownMenuItem asChild className="hover:bg-slate-700 focus:bg-slate-700 cursor-pointer">
+                      <a href="https://wa.me/919873996785" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 w-full p-3">
+                        <MessageSquare className="w-4 h-4 text-green-400" />
+                        <span className="font-medium">WhatsApp</span>
+                      </a>
+                    </DropdownMenuItem>
+                  </DropdownMenuContent>
+                </DropdownMenu>
               </div>
             </motion.div>
             
