@@ -108,7 +108,7 @@ export function ContactForm() {
                       <SelectValue placeholder="Select company size" />
                     </SelectTrigger>
                   </FormControl>
-                  <SelectContent className="z-[1000] bg-white border shadow-xl">
+                  <SelectContent className="z-[1000] bg-white border shadow-xl" position="popper" sideOffset={5}>
                     <SelectItem value="1-10">1-10 employees</SelectItem>
                     <SelectItem value="11-50">11-50 employees</SelectItem>
                     <SelectItem value="51-200">51-200 employees</SelectItem>

@@ -331,35 +331,34 @@ export default function Home() {
             <div className="grid grid-cols-2 gap-4">
               <div className="h-32 flex items-center justify-center p-6 bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden">
                 <img 
-                  src="https://static.keka.com/rebrand/img/keka-logo-dark.svg" 
+                  src="https://logos-world.net/wp-content/uploads/2021/02/Keka-Logo.png" 
                   alt="Keka" 
                   className="max-h-full max-w-full w-auto object-contain" 
                   onError={(e) => {
                     const target = e.target as HTMLImageElement;
-                    target.src = "https://placehold.co/200x80?text=Keka";
+                    target.src = "https://placehold.jp/24/0d9488/ffffff/200x80.png?text=Keka";
                   }}
                 />
               </div>
               <div className="h-32 flex items-center justify-center p-6 bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden">
                 <img 
-                  src="https://www.zoho.com/sites/default/files/zoho-logo-web.png" 
+                  src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Zoho_logo.svg/2560px-Zoho_logo.svg.png" 
                   alt="Zoho" 
                   className="max-h-full max-w-full w-auto object-contain" 
                   onError={(e) => {
                     const target = e.target as HTMLImageElement;
-                    target.src = "https://placehold.co/200x80?text=Zoho";
+                    target.src = "https://placehold.jp/24/0d9488/ffffff/200x80.png?text=Zoho";
                   }}
                 />
               </div>
               <div className="h-32 flex items-center justify-center p-6 bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden">
                 <img 
-                  src="https://www.myndsol.com/wp-content/uploads/2021/03/mynd-logo.png" 
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6_SR6_RE_v_XQ6X_Z6X6X_Z6X6X_Z6X6X_A&s" 
                   alt="MYND" 
                   className="max-h-full max-w-full w-auto object-contain" 
-                  style={{ filter: "brightness(0.8)" }}
                   onError={(e) => {
                     const target = e.target as HTMLImageElement;
-                    target.src = "https://placehold.co/200x80?text=MYND";
+                    target.src = "https://placehold.jp/24/0d9488/ffffff/200x80.png?text=MYND";
                   }}
                 />
               </div>
@@ -370,7 +369,7 @@ export default function Home() {
                   className="max-h-full max-w-full w-auto object-contain" 
                   onError={(e) => {
                     const target = e.target as HTMLImageElement;
-                    target.src = "https://placehold.co/200x80?text=Adrenalin";
+                    target.src = "https://placehold.jp/24/0d9488/ffffff/200x80.png?text=Adrenalin";
                   }}
                 />
               </div>
