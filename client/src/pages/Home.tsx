@@ -270,47 +270,47 @@ export default function Home() {
             <p className="text-lg text-slate-600">Leading enterprises across various sectors trust Bondedworks for their HR and payroll excellence.</p>
           </div>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 items-center">
-            <div className="h-24 flex items-center justify-center p-4 bg-slate-50 rounded-xl border border-slate-100 grayscale hover:grayscale-0 transition-all overflow-hidden">
+            <div className="h-24 flex items-center justify-center p-4 bg-slate-50 rounded-xl border border-slate-100 grayscale hover:grayscale-0 transition-all overflow-hidden group">
               <img 
-                src="https://www.cromacampus.com/wp-content/uploads/2021/04/croma-logo-1.png" 
+                src="/images/croma.png" 
                 alt="Croma Campus" 
-                className="max-h-full max-w-full w-auto object-contain" 
+                className="max-h-[70%] w-auto object-contain transition-transform duration-300 group-hover:scale-105" 
                 onError={(e) => {
                   const target = e.target as HTMLImageElement;
-                  target.src = "https://placehold.co/200x80?text=Croma+Campus";
+                  target.src = "https://placehold.jp/24/64748b/ffffff/200x80.png?text=Croma";
                 }}
               />
             </div>
-            <div className="h-24 flex items-center justify-center p-4 bg-slate-50 rounded-xl border border-slate-100 grayscale hover:grayscale-0 transition-all overflow-hidden">
+            <div className="h-24 flex items-center justify-center p-4 bg-slate-50 rounded-xl border border-slate-100 grayscale hover:grayscale-0 transition-all overflow-hidden group">
               <img 
-                src="https://www.abgyan.com/assets/img/logo.png" 
+                src="/images/abgyan.png" 
                 alt="ABGyan Overseas" 
-                className="max-h-full max-w-full w-auto object-contain" 
+                className="max-h-[70%] w-auto object-contain transition-transform duration-300 group-hover:scale-105" 
                 onError={(e) => {
                   const target = e.target as HTMLImageElement;
-                  target.src = "https://placehold.co/200x80?text=ABGyan";
+                  target.src = "https://placehold.jp/24/64748b/ffffff/200x80.png?text=ABGyan";
                 }}
               />
             </div>
-            <div className="h-24 flex items-center justify-center p-4 bg-slate-50 rounded-xl border border-slate-100 grayscale hover:grayscale-0 transition-all overflow-hidden">
+            <div className="h-24 flex items-center justify-center p-4 bg-slate-50 rounded-xl border border-slate-100 grayscale hover:grayscale-0 transition-all overflow-hidden group">
               <img 
-                src="https://yt3.googleusercontent.com/rPf2xMdTh4GbNpWCnKAUFHtJRuGEBC6w7JegQeWGkQo9BxHbLt7vI206YwBdtIAAzeqRR2mHe6g=s900-c-k-c0x00ffffff-no-rj" 
+                src="/images/techpratham.png" 
                 alt="TechPratham" 
-                className="max-h-full max-w-full w-auto object-contain" 
+                className="max-h-[70%] w-auto object-contain transition-transform duration-300 group-hover:scale-105" 
                 onError={(e) => {
                   const target = e.target as HTMLImageElement;
-                  target.src = "https://placehold.co/200x80?text=TechPratham";
+                  target.src = "https://placehold.jp/24/64748b/ffffff/200x80.png?text=TechPratham";
                 }}
               />
             </div>
-            <div className="h-24 flex items-center justify-center p-4 bg-slate-50 rounded-xl border border-slate-100 grayscale hover:grayscale-0 transition-all overflow-hidden">
+            <div className="h-24 flex items-center justify-center p-4 bg-slate-50 rounded-xl border border-slate-100 grayscale hover:grayscale-0 transition-all overflow-hidden group">
               <img 
-                src="https://xepotech.com/wp-content/uploads/2021/01/xepotech-logo-1.png" 
+                src="/images/xepotech.png" 
                 alt="XepoTech" 
-                className="max-h-full max-w-full w-auto object-contain" 
+                className="max-h-[70%] w-auto object-contain transition-transform duration-300 group-hover:scale-105" 
                 onError={(e) => {
                   const target = e.target as HTMLImageElement;
-                  target.src = "https://placehold.co/200x80?text=XepoTech";
+                  target.src = "https://placehold.jp/24/64748b/ffffff/200x80.png?text=XepoTech";
                 }}
               />
             </div>
