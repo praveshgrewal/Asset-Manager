@@ -272,20 +272,20 @@ export default function Home() {
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 items-center">
             <div className="h-24 flex items-center justify-center p-4 bg-slate-50 rounded-xl border border-slate-100 grayscale hover:grayscale-0 transition-all overflow-hidden group">
               <img 
-                src="/images/croma.png" 
+                src="https://images.velog.io/images/cromacampus2019/profile/13648330-c3ed-47f1-9031-f80aa83b8b4a/Croma-Campus-Social-Media-Work%20(1).png" 
                 alt="Croma Campus" 
-                className="max-h-[70%] w-auto object-contain transition-transform duration-300 group-hover:scale-105" 
+                className="max-h-[85%] w-auto object-contain transition-transform duration-300 group-hover:scale-110" 
                 onError={(e) => {
                   const target = e.target as HTMLImageElement;
-                  target.src = "https://placehold.jp/24/64748b/ffffff/200x80.png?text=Croma";
+                  target.src = "https://placehold.jp/24/64748b/ffffff/200x80.png?text=Croma+Campus";
                 }}
               />
             </div>
             <div className="h-24 flex items-center justify-center p-4 bg-slate-50 rounded-xl border border-slate-100 grayscale hover:grayscale-0 transition-all overflow-hidden group">
               <img 
-                src="/images/abgyan.png" 
+                src="https://static.wixstatic.com/media/ca476c_9535369b0e4e490b86fdc760eb993ccf~mv2.jpg" 
                 alt="ABGyan Overseas" 
-                className="max-h-[70%] w-auto object-contain transition-transform duration-300 group-hover:scale-105" 
+                className="max-h-[85%] w-auto object-contain transition-transform duration-300 group-hover:scale-110" 
                 onError={(e) => {
                   const target = e.target as HTMLImageElement;
                   target.src = "https://placehold.jp/24/64748b/ffffff/200x80.png?text=ABGyan";
@@ -294,9 +294,9 @@ export default function Home() {
             </div>
             <div className="h-24 flex items-center justify-center p-4 bg-slate-50 rounded-xl border border-slate-100 grayscale hover:grayscale-0 transition-all overflow-hidden group">
               <img 
-                src="/images/techpratham.png" 
+                src="https://yt3.googleusercontent.com/rPf2xMdTh4GbNpWCnKAUFHtJRuGEBC6w7JegQeWGkQo9BxHbLt7vI206YwBdtIAAzeqRR2mHe6g=s900-c-k-c0x00ffffff-no-rj" 
                 alt="TechPratham" 
-                className="max-h-[70%] w-auto object-contain transition-transform duration-300 group-hover:scale-105" 
+                className="max-h-[85%] w-auto object-contain transition-transform duration-300 group-hover:scale-110" 
                 onError={(e) => {
                   const target = e.target as HTMLImageElement;
                   target.src = "https://placehold.jp/24/64748b/ffffff/200x80.png?text=TechPratham";
@@ -305,9 +305,9 @@ export default function Home() {
             </div>
             <div className="h-24 flex items-center justify-center p-4 bg-slate-50 rounded-xl border border-slate-100 grayscale hover:grayscale-0 transition-all overflow-hidden group">
               <img 
-                src="/images/xepotech.png" 
+                src="https://xapotechsystems.com/images/xpotechsysytem.png" 
                 alt="XepoTech" 
-                className="max-h-[70%] w-auto object-contain transition-transform duration-300 group-hover:scale-105" 
+                className="max-h-[85%] w-auto object-contain transition-transform duration-300 group-hover:scale-110" 
                 onError={(e) => {
                   const target = e.target as HTMLImageElement;
                   target.src = "https://placehold.jp/24/64748b/ffffff/200x80.png?text=XepoTech";
