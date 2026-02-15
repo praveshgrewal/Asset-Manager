@@ -312,16 +312,24 @@ export default function Home() {
               <h2 className="text-3xl md:text-4xl font-bold font-display mb-6">Why Choose Bondedworks?</h2>
               <div className="space-y-8">
                 <FeatureItem 
-                  title="Accuracy & Automation" 
+                  title="Unmatched Accuracy" 
                   desc="Our automated systems and expert review process ensure zero-error payroll processing."
+                />
+                <FeatureItem 
+                  title="Zero penalties" 
+                  desc="We ensure 100% compliance with all statutory regulations to avoid any legal penalties."
+                />
+                <FeatureItem 
+                  title="Payroll & Compliance Specialists" 
+                  desc="Our team of experts handles everything from tax filings to labor law adherence."
+                />
+                <FeatureItem 
+                  title="High-Quality Talent Acquisition" 
+                  desc="Strategic staffing solutions to find the perfect fit for your organization."
                 />
                 <FeatureItem 
                   title="Data Security" 
                   desc="Enterprise-grade security protocols to protect your sensitive employee and financial data."
-                />
-                <FeatureItem 
-                  title="Compliance Expertise" 
-                  desc="Stay ahead of regulatory changes with our deep expertise in statutory compliance."
                 />
                 <FeatureItem 
                   title="Dedicated Support" 
