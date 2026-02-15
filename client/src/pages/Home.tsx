@@ -333,7 +333,7 @@ export default function Home() {
                 <img 
                   src="/images/keka.png" 
                   alt="Keka" 
-                  className="max-h-full max-w-full w-auto object-contain" 
+                  className="max-h-full w-auto object-contain" 
                   onError={(e) => {
                     const target = e.target as HTMLImageElement;
                     target.src = "https://placehold.jp/24/0d9488/ffffff/200x80.png?text=Keka";
@@ -344,7 +344,7 @@ export default function Home() {
                 <img 
                   src="/images/zoho.png" 
                   alt="Zoho" 
-                  className="max-h-full max-w-full w-auto object-contain" 
+                  className="max-h-full w-auto object-contain" 
                   onError={(e) => {
                     const target = e.target as HTMLImageElement;
                     target.src = "https://placehold.jp/24/0d9488/ffffff/200x80.png?text=Zoho";
@@ -355,7 +355,7 @@ export default function Home() {
                 <img 
                   src="/images/mynd.png" 
                   alt="MYND" 
-                  className="max-h-full max-w-full w-auto object-contain" 
+                  className="max-h-full w-auto object-contain" 
                   onError={(e) => {
                     const target = e.target as HTMLImageElement;
                     target.src = "https://placehold.jp/24/0d9488/ffffff/200x80.png?text=MYND";
@@ -366,7 +366,7 @@ export default function Home() {
                 <img 
                   src="/images/adrenalin.png" 
                   alt="Adrenalin" 
-                  className="max-h-full max-w-full w-auto object-contain" 
+                  className="max-h-full w-auto object-contain" 
                   onError={(e) => {
                     const target = e.target as HTMLImageElement;
                     target.src = "https://placehold.jp/24/0d9488/ffffff/200x80.png?text=Adrenalin";
