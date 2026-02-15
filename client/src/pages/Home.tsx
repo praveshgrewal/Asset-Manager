@@ -262,23 +262,53 @@ export default function Home() {
         </div>
       </section>
 
+      {/* MARKET LEADERS SECTION */}
+      <section className="py-24 bg-white">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="text-center max-w-3xl mx-auto mb-16">
+            <h2 className="text-3xl md:text-4xl font-bold font-display text-slate-900 mb-4">Trusted by Market Leaders</h2>
+            <p className="text-lg text-slate-600">Leading enterprises across various sectors trust Bondedworks for their HR and payroll excellence.</p>
+          </div>
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 items-center">
+            <div className="h-24 flex items-center justify-center p-4 bg-slate-50 rounded-xl border border-slate-100 grayscale hover:grayscale-0 transition-all">
+              <img src="/images/clients/croma-campus.png" alt="Croma Campus" className="max-h-full max-w-full object-contain" />
+            </div>
+            <div className="h-24 flex items-center justify-center p-4 bg-slate-50 rounded-xl border border-slate-100 grayscale hover:grayscale-0 transition-all">
+              <img src="/images/clients/abgyan-overseas.png" alt="ABGyan Overseas" className="max-h-full max-w-full object-contain" />
+            </div>
+            <div className="h-24 flex items-center justify-center p-4 bg-slate-50 rounded-xl border border-slate-100 grayscale hover:grayscale-0 transition-all">
+              <img src="https://yt3.googleusercontent.com/rPf2xMdTh4GbNpWCnKAUFHtJRuGEBC6w7JegQeWGkQo9BxHbLt7vI206YwBdtIAAzeqRR2mHe6g=s900-c-k-c0x00ffffff-no-rj" alt="TechPratham" className="max-h-full max-w-full object-contain" />
+            </div>
+            <div className="h-24 flex items-center justify-center p-4 bg-slate-50 rounded-xl border border-slate-100 grayscale hover:grayscale-0 transition-all">
+              <img src="/images/clients/xepotech.png" alt="XepoTech" className="max-h-full max-w-full object-contain" />
+            </div>
+            <div className="h-24 flex items-center justify-center p-4 bg-slate-50 rounded-xl border border-slate-100 grayscale hover:grayscale-0 transition-all opacity-50">
+              {/* Placeholder for future logo */}
+            </div>
+            <div className="h-24 flex items-center justify-center p-4 bg-slate-50 rounded-xl border border-slate-100 grayscale hover:grayscale-0 transition-all opacity-50">
+              {/* Placeholder for future logo */}
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* PARTNERS SECTION */}
-      <section id="clients" className="py-24 bg-slate-50">
+      <section id="partners" className="py-24 bg-slate-50">
         <div className="container mx-auto px-4 md:px-6">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             {/* Logo Grid */}
             <div className="grid grid-cols-2 gap-4">
               <div className="h-32 flex items-center justify-center p-6 bg-white rounded-xl shadow-sm border border-slate-100">
-                <img src="/images/clients/croma-campus.png" alt="Croma Campus" className="max-h-full max-w-full object-contain" />
+                <img src="https://static.keka.com/rebrand/img/keka-logo-dark.svg" alt="Keka" className="max-h-full max-w-full object-contain" />
               </div>
               <div className="h-32 flex items-center justify-center p-6 bg-white rounded-xl shadow-sm border border-slate-100">
-                <img src="/images/clients/abgyan-overseas.png" alt="ABGyan Overseas" className="max-h-full max-w-full object-contain" />
+                <img src="https://www.zoho.com/sites/default/files/zoho-logo-web.png" alt="Zoho" className="max-h-full max-w-full object-contain" />
               </div>
               <div className="h-32 flex items-center justify-center p-6 bg-white rounded-xl shadow-sm border border-slate-100">
-                <img src="https://yt3.googleusercontent.com/rPf2xMdTh4GbNpWCnKAUFHtJRuGEBC6w7JegQeWGkQo9BxHbLt7vI206YwBdtIAAzeqRR2mHe6g=s900-c-k-c0x00ffffff-no-rj" alt="TechPratham" className="max-h-full max-w-full object-contain" />
+                <img src="https://www.myndsol.com/wp-content/uploads/2021/03/mynd-logo.png" alt="MYND" className="max-h-full max-w-full object-contain" />
               </div>
               <div className="h-32 flex items-center justify-center p-6 bg-white rounded-xl shadow-sm border border-slate-100">
-                <img src="/images/clients/xepotech.png" alt="XepoTech" className="max-h-full max-w-full object-contain" />
+                <img src="https://www.adrenalin.com/wp-content/uploads/2021/03/Adrenalin-Logo.png" alt="Adrenalin" className="max-h-full max-w-full object-contain" />
               </div>
             </div>
 
