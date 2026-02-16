@@ -261,11 +261,27 @@ export default function Home() {
                 }}
               />
             </div>
-            <div className="h-32 flex items-center justify-center p-4 bg-slate-50 rounded-xl border border-slate-100 grayscale hover:grayscale-0 transition-all opacity-50">
-              {/* Placeholder for future logo */}
+            <div className="h-32 flex items-center justify-center p-4 bg-slate-50 rounded-xl border border-slate-100 transition-all overflow-hidden group">
+              <img 
+                src="/images/promien.png" 
+                alt="Promien Services" 
+                className="max-h-[85%] w-auto object-contain transition-transform duration-300 group-hover:scale-110" 
+                onError={(e) => {
+                  const target = e.target as HTMLImageElement;
+                  target.src = "https://placehold.jp/24/64748b/ffffff/200x80.png?text=Promien";
+                }}
+              />
             </div>
-            <div className="h-32 flex items-center justify-center p-4 bg-slate-50 rounded-xl border border-slate-100 grayscale hover:grayscale-0 transition-all opacity-50">
-              {/* Placeholder for future logo */}
+            <div className="h-32 flex items-center justify-center p-4 bg-slate-50 rounded-xl border border-slate-100 transition-all overflow-hidden group">
+              <img 
+                src="/images/pradyumna.png" 
+                alt="Pradyumna Info Tech" 
+                className="max-h-[85%] w-auto object-contain transition-transform duration-300 group-hover:scale-110" 
+                onError={(e) => {
+                  const target = e.target as HTMLImageElement;
+                  target.src = "https://placehold.jp/24/64748b/ffffff/200x80.png?text=Pradyumna";
+                }}
+              />
             </div>
           </div>
         </div>
