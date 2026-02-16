@@ -327,12 +327,12 @@ export default function Home() {
               </div>
               <div className="h-40 flex items-center justify-center p-6 bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden">
                 <img 
-                  src="/images/adrenalin.png" 
-                  alt="Adrenalin" 
+                  src="/images/greythr.png" 
+                  alt="greytHR" 
                   className="max-h-[85%] w-auto object-contain" 
                   onError={(e) => {
                     const target = e.target as HTMLImageElement;
-                    target.src = "https://placehold.jp/24/0d9488/ffffff/200x80.png?text=Adrenalin";
+                    target.src = "https://placehold.jp/24/0d9488/ffffff/200x80.png?text=greytHR";
                   }}
                 />
               </div>
