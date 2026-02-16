@@ -8,8 +8,8 @@ export function Footer() {
           {/* Company Info */}
           <div>
             <div className="flex items-center gap-2 mb-6">
-              <img src="/images/hsv-logo.png" alt="Bonded Works" className="h-12 w-auto" />
-              <span className="text-2xl font-extrabold font-display">Bondedworks</span>
+              <img src="/images/hsv-logo.png" alt="BondedWorks" className="h-12 w-auto brightness-0 invert sepia(1) saturate(5) hue-rotate(10deg)" />
+              <span className="text-2xl font-extrabold font-display text-white">BondedWorks</span>
             </div>
             <p className="text-slate-400 mb-6 leading-relaxed">
               Delivering expert payroll, HR management, and compliance solutions — we automate your processes so you can focus on scaling.
@@ -51,7 +51,7 @@ export function Footer() {
             <ul className="space-y-4 text-slate-400">
               <li className="flex items-start gap-3">
                 <MapPin className="w-5 h-5 text-teal-500 mt-1 shrink-0" />
-                <span>123 Business Park Dr,<br />Suite 400<br />New York, NY 10001</span>
+                <span>Sector 2, Noida,<br />Uttar Pradesh 201301</span>
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="w-5 h-5 text-teal-500 shrink-0" />
@@ -59,14 +59,14 @@ export function Footer() {
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="w-5 h-5 text-teal-500 shrink-0" />
-                <a href="mailto:info@hsvgroup.com" className="hover:text-white transition-colors">info@hsvgroup.com</a>
+                <a href="mailto:info@bondedworks.com" className="hover:text-white transition-colors">info@bondedworks.com</a>
               </li>
             </ul>
           </div>
         </div>
 
         <div className="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-slate-500">
-          <p>© {new Date().getFullYear()} Bondedworks. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} BondedWorks. All rights reserved.</p>
           <p>Designed for Excellence.</p>
         </div>
       </div>

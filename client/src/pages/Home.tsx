@@ -213,15 +213,15 @@ export default function Home() {
       <section className="py-24 bg-white">
         <div className="container mx-auto px-4 md:px-6">
           <div className="text-center max-w-3xl mx-auto mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold font-display text-slate-900 mb-4">Trusted by Market Leaders</h2>
-            <p className="text-lg text-slate-600">Leading enterprises across various sectors trust Bondedworks for their HR and payroll excellence.</p>
+            <h2 className="text-3xl md:text-4xl font-bold font-display text-slate-900 mb-4">Trusted Market Leaders</h2>
+            <p className="text-lg text-slate-600">Leading enterprises across various sectors trust BondedWorks for their HR and payroll excellence.</p>
           </div>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 items-center">
             <div className="h-32 flex items-center justify-center p-4 bg-slate-50 rounded-xl border border-slate-100 transition-all overflow-hidden group">
               <img 
                 src="https://images.velog.io/images/cromacampus2019/profile/13648330-c3ed-47f1-9031-f80aa83b8b4a/Croma-Campus-Social-Media-Work%20(1).png" 
                 alt="Croma Campus" 
-                className="max-h-[85%] w-auto object-contain transition-transform duration-300 group-hover:scale-110" 
+                className="max-h-full w-full object-contain transition-transform duration-300 group-hover:scale-110" 
                 onError={(e) => {
                   const target = e.target as HTMLImageElement;
                   target.src = "https://placehold.jp/24/64748b/ffffff/200x80.png?text=Croma+Campus";
@@ -232,7 +232,7 @@ export default function Home() {
               <img 
                 src="https://static.wixstatic.com/media/ca476c_9535369b0e4e490b86fdc760eb993ccf~mv2.jpg" 
                 alt="ABGyan Overseas" 
-                className="max-h-[85%] w-auto object-contain transition-transform duration-300 group-hover:scale-110" 
+                className="max-h-full w-full object-contain transition-transform duration-300 group-hover:scale-110" 
                 onError={(e) => {
                   const target = e.target as HTMLImageElement;
                   target.src = "https://placehold.jp/24/64748b/ffffff/200x80.png?text=ABGyan";
@@ -243,7 +243,7 @@ export default function Home() {
               <img 
                 src="https://yt3.googleusercontent.com/rPf2xMdTh4GbNpWCnKAUFHtJRuGEBC6w7JegQeWGkQo9BxHbLt7vI206YwBdtIAAzeqRR2mHe6g=s900-c-k-c0x00ffffff-no-rj" 
                 alt="TechPratham" 
-                className="max-h-[85%] w-auto object-contain transition-transform duration-300 group-hover:scale-110" 
+                className="max-h-full w-full object-contain transition-transform duration-300 group-hover:scale-110" 
                 onError={(e) => {
                   const target = e.target as HTMLImageElement;
                   target.src = "https://placehold.jp/24/64748b/ffffff/200x80.png?text=TechPratham";
@@ -254,7 +254,7 @@ export default function Home() {
               <img 
                 src="https://xapotechsystems.com/images/xpotechsysytem.png" 
                 alt="XepoTech" 
-                className="max-h-[85%] w-auto object-contain transition-transform duration-300 group-hover:scale-110" 
+                className="max-h-full w-full object-contain transition-transform duration-300 group-hover:scale-110" 
                 onError={(e) => {
                   const target = e.target as HTMLImageElement;
                   target.src = "https://placehold.jp/24/64748b/ffffff/200x80.png?text=XepoTech";
@@ -265,7 +265,7 @@ export default function Home() {
               <img 
                 src="/images/promien.png" 
                 alt="Promien Services" 
-                className="max-h-[85%] w-auto object-contain transition-transform duration-300 group-hover:scale-110" 
+                className="max-h-full w-full object-contain transition-transform duration-300 group-hover:scale-110" 
                 onError={(e) => {
                   const target = e.target as HTMLImageElement;
                   target.src = "https://placehold.jp/24/64748b/ffffff/200x80.png?text=Promien";
@@ -276,7 +276,7 @@ export default function Home() {
               <img 
                 src="/images/pradyumna.png" 
                 alt="Pradyumna Info Tech" 
-                className="max-h-[85%] w-auto object-contain transition-transform duration-300 group-hover:scale-110" 
+                className="max-h-full w-full object-contain transition-transform duration-300 group-hover:scale-110" 
                 onError={(e) => {
                   const target = e.target as HTMLImageElement;
                   target.src = "https://placehold.jp/24/64748b/ffffff/200x80.png?text=Pradyumna";
@@ -293,49 +293,49 @@ export default function Home() {
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div className="grid grid-cols-2 gap-4">
               <div className="h-40 flex items-center justify-center p-6 bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden">
-                <img 
-                  src="/images/keka.png" 
-                  alt="Keka" 
-                  className="max-h-[85%] w-auto object-contain" 
-                  onError={(e) => {
-                    const target = e.target as HTMLImageElement;
-                    target.src = "https://placehold.jp/24/0d9488/ffffff/200x80.png?text=Keka";
-                  }}
-                />
-              </div>
-              <div className="h-40 flex items-center justify-center p-6 bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden">
-                <img 
-                  src="/images/zoho.png" 
-                  alt="Zoho" 
-                  className="max-h-[85%] w-auto object-contain" 
-                  onError={(e) => {
-                    const target = e.target as HTMLImageElement;
-                    target.src = "https://placehold.jp/24/0d9488/ffffff/200x80.png?text=Zoho";
-                  }}
-                />
-              </div>
-              <div className="h-40 flex items-center justify-center p-6 bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden">
-                <img 
-                  src="/images/mynd.png" 
-                  alt="MYND" 
-                  className="max-h-[85%] w-auto object-contain" 
-                  onError={(e) => {
-                    const target = e.target as HTMLImageElement;
-                    target.src = "https://placehold.jp/24/0d9488/ffffff/200x80.png?text=MYND";
-                  }}
-                />
-              </div>
-              <div className="h-40 flex items-center justify-center p-6 bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden">
-                <img 
-                  src="/images/greythr.png" 
-                  alt="greytHR" 
-                  className="max-h-[85%] w-auto object-contain" 
-                  onError={(e) => {
-                    const target = e.target as HTMLImageElement;
-                    target.src = "https://placehold.jp/24/0d9488/ffffff/200x80.png?text=greytHR";
-                  }}
-                />
-              </div>
+              <img 
+                src="/images/keka.png" 
+                alt="Keka" 
+                className="max-h-full w-full object-contain" 
+                onError={(e) => {
+                  const target = e.target as HTMLImageElement;
+                  target.src = "https://placehold.jp/24/0d9488/ffffff/200x80.png?text=Keka";
+                }}
+              />
+            </div>
+            <div className="h-40 flex items-center justify-center p-6 bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden">
+              <img 
+                src="/images/zoho.png" 
+                alt="Zoho" 
+                className="max-h-full w-full object-contain" 
+                onError={(e) => {
+                  const target = e.target as HTMLImageElement;
+                  target.src = "https://placehold.jp/24/0d9488/ffffff/200x80.png?text=Zoho";
+                }}
+              />
+            </div>
+            <div className="h-40 flex items-center justify-center p-6 bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden">
+              <img 
+                src="/images/mynd.png" 
+                alt="MYND" 
+                className="max-h-full w-full object-contain" 
+                onError={(e) => {
+                  const target = e.target as HTMLImageElement;
+                  target.src = "https://placehold.jp/24/0d9488/ffffff/200x80.png?text=MYND";
+                }}
+              />
+            </div>
+            <div className="h-40 flex items-center justify-center p-6 bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden">
+              <img 
+                src="/images/greythr.png" 
+                alt="greytHR" 
+                className="max-h-full w-full object-contain" 
+                onError={(e) => {
+                  const target = e.target as HTMLImageElement;
+                  target.src = "https://placehold.jp/24/0d9488/ffffff/200x80.png?text=greytHR";
+                }}
+              />
+            </div>
             </div>
 
             {/* Content */}
@@ -362,10 +362,14 @@ export default function Home() {
         {/* Background Texture */}
         <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#ffffff33_1px,transparent_1px)] [background-size:16px_16px]"></div>
         
-        <div className="container mx-auto px-4 md:px-6 relative z-10">
-          <div className="grid lg:grid-cols-2 gap-16 items-center">
+        <div className="container mx-auto px-4 md:px-6 relative z-10 text-center">
+          <h2 className="text-3xl md:text-5xl font-bold font-display mb-12">
+            We're ready to grow <span className="text-teal-400">your business...</span>
+          </h2>
+          
+          <div className="grid lg:grid-cols-2 gap-16 items-center text-left">
             <div>
-              <h2 className="text-3xl md:text-4xl font-bold font-display mb-6">Why Choose Bondedworks?</h2>
+              <h2 className="text-3xl md:text-4xl font-bold font-display mb-6">Why Choose BondedWorks?</h2>
               <div className="space-y-8">
                 <FeatureItem 
                   title="Unmatched Accuracy" 
