@@ -67,7 +67,8 @@ export function Navbar() {
         "fixed top-0 left-0 right-0 z-50 transition-all duration-300 border-b border-transparent",
         isScrolled
           ? "bg-slate-900/95 backdrop-blur-md shadow-lg border-slate-800 py-3"
-          : "bg-slate-900 py-5"
+          : "bg-slate-900 py-5",
+        mobileMenuOpen && "bg-slate-900 h-screen md:h-auto"
       )}
     >
       <div className="container mx-auto px-4 md:px-6">
@@ -75,9 +76,9 @@ export function Navbar() {
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2 group">
             <div className="relative overflow-hidden">
-              <img src="/images/hsv-logo.png" alt="Bondedworks" className="h-10 w-auto group-hover:scale-105 transition-transform brightness-0 invert" />
+              <img src="/images/hsv-logo.png" alt="Bondedworks" className="h-12 w-auto group-hover:scale-105 transition-transform brightness-0 invert" />
             </div>
-            <span className={cn("text-2xl font-extrabold font-display tracking-tight text-white")}>
+            <span className={cn("text-3xl font-extrabold font-display tracking-tight text-white")}>
               Bondedworks
             </span>
           </Link>
@@ -163,7 +164,7 @@ export function Navbar() {
 
           {/* Mobile Menu Toggle */}
           <button
-            className="md:hidden p-2 text-gray-600"
+            className="md:hidden p-2 text-white"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
           >
             {mobileMenuOpen ? <X /> : <Menu />}
@@ -173,24 +174,55 @@ export function Navbar() {
 
       {/* Mobile Menu */}
       {mobileMenuOpen && (
-        <div className="absolute top-full left-0 right-0 bg-white border-b shadow-lg p-4 md:hidden flex flex-col gap-4 animate-in slide-in-from-top-5">
-          {navItems.map((item) => (
-            <a
-              key={item.name}
-              href={item.href}
-              className="text-lg font-medium text-gray-800 py-2 border-b border-gray-100"
-              onClick={() => setMobileMenuOpen(false)}
+        <div className="fixed inset-0 top-[72px] bg-slate-900 z-40 md:hidden flex flex-col p-6 animate-in slide-in-from-top-5">
+          <div className="flex flex-col gap-2">
+            {navItems.map((item) => (
+              <div key={item.name} className="flex flex-col">
+                <a
+                  href={item.href}
+                  className="text-xl font-bold text-white py-4 border-b border-slate-800 flex justify-between items-center"
+                  onClick={() => !item.dropdown && setMobileMenuOpen(false)}
+                >
+                  {item.name}
+                  {item.dropdown && <ArrowRight className="w-5 h-5 text-teal-400" />}
+                </a>
+                {item.dropdown && (
+                  <div className="flex flex-col pl-4 gap-2 py-2">
+                    {item.dropdown.map((sub) => (
+                      <a 
+                        key={sub.name} 
+                        href={sub.href} 
+                        className="text-slate-400 py-2 text-sm"
+                        onClick={() => setMobileMenuOpen(false)}
+                      >
+                        {sub.name}
+                      </a>
+                    ))}
+                  </div>
+                )}
+              </div>
+            ))}
+          </div>
+          
+          <div className="mt-auto pt-10 pb-8 flex flex-col gap-4">
+            <div className="grid grid-cols-2 gap-4">
+              <a href="tel:9873996785" className="flex flex-col items-center justify-center p-4 bg-slate-800 rounded-2xl border border-slate-700">
+                <Phone className="w-6 h-6 text-teal-400 mb-2" />
+                <span className="text-white font-bold text-sm">Call Now</span>
+              </a>
+              <a href="https://wa.me/919873996785" target="_blank" rel="noopener noreferrer" className="flex flex-col items-center justify-center p-4 bg-slate-800 rounded-2xl border border-slate-700">
+                <MessageSquare className="w-6 h-6 text-green-400 mb-2" />
+                <span className="text-white font-bold text-sm">WhatsApp</span>
+              </a>
+            </div>
+            
+            <Button 
+              className="w-full h-14 text-lg font-bold bg-white text-slate-900 rounded-2xl"
+              onClick={scrollToContact}
             >
-              {item.name}
-            </a>
-          ))}
-          <Button 
-            className="w-full bg-gradient-brand mt-4"
-            onClick={scrollToContact}
-          >
-            Request a Demo
-            <ArrowRight className="w-4 h-4 ml-2" />
-          </Button>
+              Request a Demo
+            </Button>
+          </div>
         </div>
       )}
     </nav>
