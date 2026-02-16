@@ -137,63 +137,17 @@ export default function Home() {
               transition={{ delay: 0.3, duration: 0.8 }}
               className="relative hidden lg:block"
             >
-              {/* Main Logo Image in Hero Section */}
-              <div className="relative z-20 mb-12 transform rotate-[-1deg] hover:rotate-0 transition-transform duration-500">
+              {/* Main Illustration Image in Hero Section */}
+              <div className="relative z-10 transform hover:scale-[1.02] transition-transform duration-500">
                 <img 
-                  src="/images/hsv-logo.png" 
-                  alt="Bonded Works Logo" 
-                  className="w-full max-w-sm mx-auto rounded-3xl shadow-2xl border border-white/20"
+                  src="/images/hero-illustration.png" 
+                  alt="Bondedworks HR & Payroll Illustration" 
+                  className="w-full h-auto drop-shadow-2xl"
                 />
               </div>
 
-              {/* Illustration Placeholder */}
-              <div className="relative z-10 bg-white p-6 rounded-3xl shadow-2xl border border-slate-100 max-w-md mx-auto transform rotate-[-2deg]">
-                <div className="flex items-center gap-4 mb-6">
-                  <div className="h-12 w-12 rounded-full bg-green-100 flex items-center justify-center text-green-600">
-                    <CheckCircle2 className="w-6 h-6" />
-                  </div>
-                  <div>
-                    <div className="text-sm text-slate-500">Payroll Status</div>
-                    <div className="font-bold text-slate-900">Processed Successfully</div>
-                  </div>
-                  <div className="ml-auto text-green-600 font-bold">100%</div>
-                </div>
-                
-                <div className="space-y-4">
-                  <div className="h-24 bg-slate-50 rounded-xl p-4 flex items-center justify-between">
-                    <div className="flex gap-3 items-center">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center text-blue-600">
-                        <Users className="w-5 h-5" />
-                      </div>
-                      <div>
-                        <div className="text-xs text-slate-500">Active Employees</div>
-                        <div className="font-bold">1,248</div>
-                      </div>
-                    </div>
-                    <div className="h-8 w-24 bg-green-50 text-green-700 rounded-lg flex items-center justify-center text-xs font-bold">
-                      +12% Growth
-                    </div>
-                  </div>
-                  
-                  <div className="h-24 bg-slate-50 rounded-xl p-4 flex items-center justify-between">
-                    <div className="flex gap-3 items-center">
-                      <div className="w-10 h-10 rounded-full bg-purple-100 flex items-center justify-center text-purple-600">
-                        <ShieldCheck className="w-5 h-5" />
-                      </div>
-                      <div>
-                        <div className="text-xs text-slate-500">Compliance Score</div>
-                        <div className="font-bold">Excellent</div>
-                      </div>
-                    </div>
-                    <div className="h-2 w-24 bg-gray-200 rounded-full overflow-hidden">
-                      <div className="h-full bg-purple-500 w-[95%]"></div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
               {/* Decorative elements behind */}
-              <div className="absolute top-10 -right-10 w-full h-full bg-gradient-to-br from-primary/20 to-secondary/20 rounded-3xl rotate-[5deg] -z-10 blur-sm"></div>
+              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-gradient-to-br from-primary/10 to-secondary/10 rounded-full -z-10 blur-3xl opacity-60"></div>
             </motion.div>
           </div>
         </div>
