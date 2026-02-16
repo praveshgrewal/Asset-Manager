@@ -364,7 +364,7 @@ export default function Home() {
         
         <div className="container mx-auto px-4 md:px-6 relative z-10 text-center">
           <h2 className="text-3xl md:text-5xl font-bold font-display mb-12">
-            We're ready to grow <span className="text-teal-400">your business...</span>
+            We're ready to grow <span className="text-gradient">your business...</span>
           </h2>
           
           <div className="grid lg:grid-cols-2 gap-16 items-center text-left">
