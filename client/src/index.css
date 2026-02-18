@@ -3,7 +3,7 @@
 @tailwind utilities;
 
 :root {
-  /* Clean & Elegant Light Theme - Teal & Blue Focus */
+  /* Brand Colors - Professional Teal & Blue Theme */
   --primary: 175 84% 32%; /* Teal 700 */
   --primary-foreground: 0 0% 100%;
   
@@ -13,20 +13,20 @@
   --accent: 175 70% 96%; /* Teal 50 */
   --accent-foreground: 175 84% 32%;
 
-  --background: 210 40% 98%; /* Very Light Blue-Gray */
+  --background: 0 0% 100%;
   --foreground: 222 47% 11%;
 
-  --muted: 210 40% 96%;
-  --muted-foreground: 215 16% 47%;
+  --muted: 210 40% 96.1%;
+  --muted-foreground: 215.4 16.3% 46.9%;
 
   --card: 0 0% 100%;
   --card-foreground: 222 47% 11%;
 
-  --border: 214 32% 91%;
-  --input: 214 32% 91%;
+  --border: 214.3 31.8% 91.4%;
+  --input: 214.3 31.8% 91.4%;
   --ring: 175 84% 32%;
 
-  --destructive: 0 84% 60%;
+  --destructive: 0 84.2% 60.2%;
   --destructive-foreground: 210 40% 98%;
 
   --radius: 0.75rem;
@@ -41,10 +41,9 @@
   }
   body {
     @apply bg-background text-foreground antialiased font-sans selection:bg-primary/20 selection:text-primary;
-    background-image: none;
   }
   h1, h2, h3, h4, h5, h6 {
-    @apply font-display tracking-tight font-bold;
+    @apply font-display tracking-tight;
   }
 }
 
@@ -54,18 +53,8 @@
   }
   
   .bg-gradient-brand {
-    @apply bg-gradient-to-r from-primary to-secondary shadow-lg shadow-primary/20;
+    @apply bg-gradient-to-r from-primary to-secondary;
   }
-
-  .glass-card {
-    @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-xl;
-  }
-}
-
-@keyframes gradient-shift {
-  0% { background-position: 0% 50%; }
-  50% { background-position: 100% 50%; }
-  100% { background-position: 0% 50%; }
 }
 
 /* Smooth Scrolling */
