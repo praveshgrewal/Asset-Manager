@@ -137,20 +137,20 @@ export default function Home() {
               transition={{ delay: 0.3, duration: 0.8 }}
               className="relative hidden lg:block"
             >
-              {/* Main Amazing Graphic in Hero Section */}
+              {/* Logo with Amazing Shadow Effect in Hero Section */}
               <div className="relative z-10 transform hover:scale-[1.05] transition-transform duration-700 flex justify-center group">
-                <div className="absolute -inset-1 bg-gradient-to-r from-teal-500/20 to-emerald-500/20 rounded-3xl blur-xl opacity-50 group-hover:opacity-100 transition duration-1000 group-hover:duration-200"></div>
-                <div className="relative bg-white/5 backdrop-blur-md border border-white/20 p-1 rounded-3xl shadow-2xl overflow-hidden">
+                <div className="absolute -inset-1 bg-gradient-to-r from-teal-500/40 to-emerald-500/40 rounded-full blur-2xl opacity-50 group-hover:opacity-100 transition duration-1000 group-hover:duration-200"></div>
+                <div className="relative p-8 rounded-full">
                   <img 
-                    src="/images/home-hero-graphic-amazing.png" 
-                    alt="BondedWorks Excellence" 
-                    className="w-full max-w-lg h-auto rounded-2xl shadow-inner"
+                    src="/images/bonded-logo-glow-transparent.png" 
+                    alt="BondedWorks Logo" 
+                    className="w-full max-w-md h-auto drop-shadow-[0_0_50px_rgba(20,184,166,0.5)]"
                   />
                 </div>
               </div>
 
               {/* Decorative elements behind */}
-              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[150%] h-[150%] bg-gradient-to-br from-teal-500/10 via-primary/5 to-emerald-500/10 rounded-full -z-10 blur-[120px] animate-pulse"></div>
+              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[150%] h-[150%] bg-gradient-to-br from-teal-500/20 via-primary/10 to-emerald-500/20 rounded-full -z-10 blur-[120px] animate-pulse"></div>
             </motion.div>
           </div>
         </div>
