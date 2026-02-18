@@ -84,7 +84,7 @@ export function Navbar() {
           </Link>
 
           {/* Desktop Nav */}
-          <div className="hidden md:flex items-center gap-8">
+          <div className="hidden md:flex items-center gap-6 lg:gap-8">
             {navItems.map((item) => (
               <div 
                 key={item.name} 
@@ -130,33 +130,38 @@ export function Navbar() {
           </div>
 
           {/* CTA Buttons */}
-          <div className="hidden md:flex items-center gap-4">
-            <DropdownMenu>
-              <DropdownMenuTrigger asChild>
-                <button className="flex items-center gap-2 text-sm font-medium text-slate-300 hover:text-white transition-colors">
-                  <Phone className="w-4 h-4 text-teal-400" />
-                  <span className="font-bold">Talk to Expert</span>
-                </button>
-              </DropdownMenuTrigger>
-              <DropdownMenuContent align="end" className="bg-slate-800 border-slate-700 text-slate-200 w-48">
-                <DropdownMenuItem asChild className="hover:bg-slate-700 focus:bg-slate-700 cursor-pointer">
-                  <a href="tel:9873996785" className="flex items-center gap-2 w-full p-2">
-                    <Phone className="w-4 h-4 text-teal-400" />
-                    <span>Call Now</span>
-                  </a>
-                </DropdownMenuItem>
-                <DropdownMenuItem asChild className="hover:bg-slate-700 focus:bg-slate-700 cursor-pointer">
-                  <a href="https://wa.me/919873996785" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 w-full p-2">
-                    <MessageSquare className="w-4 h-4 text-green-400" />
-                    <span>WhatsApp</span>
-                  </a>
-                </DropdownMenuItem>
-              </DropdownMenuContent>
-            </DropdownMenu>
+          <div className="hidden md:flex items-center gap-3 lg:gap-4">
+            <a 
+              href="tel:9873996785" 
+              className="flex items-center gap-2 px-3 py-2 rounded-full hover:bg-slate-800 transition-all group/call"
+            >
+              <div className="h-8 w-8 rounded-full bg-teal-500/10 flex items-center justify-center group-hover/call:bg-teal-500/20 transition-colors">
+                <Phone className="w-4 h-4 text-teal-400" />
+              </div>
+              <div className="flex flex-col">
+                <span className="text-[10px] uppercase tracking-wider text-slate-500 font-bold leading-none">Call Expert</span>
+                <span className="text-sm font-bold text-slate-200 group-hover/call:text-white transition-colors">9873996785</span>
+              </div>
+            </a>
+
+            <a 
+              href="https://wa.me/919873996785" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="flex items-center gap-2 px-3 py-2 rounded-full hover:bg-slate-800 transition-all group/wa"
+            >
+              <div className="h-8 w-8 rounded-full bg-green-500/10 flex items-center justify-center group-hover/wa:bg-green-500/20 transition-colors">
+                <MessageSquare className="w-4 h-4 text-green-400" />
+              </div>
+              <div className="flex flex-col">
+                <span className="text-[10px] uppercase tracking-wider text-slate-500 font-bold leading-none">WhatsApp</span>
+                <span className="text-sm font-bold text-slate-200 group-hover/wa:text-white transition-colors">Connect Now</span>
+              </div>
+            </a>
             
             <Button 
               onClick={scrollToContact}
-              className="bg-white text-slate-900 hover:bg-slate-100 shadow-lg text-sm font-bold rounded-full px-6 transition-all hover:translate-y-[-1px]"
+              className="bg-gradient-brand text-white shadow-lg text-sm font-bold rounded-full px-6 transition-all hover:scale-105 active:scale-95"
             >
               Request a Demo
             </Button>
