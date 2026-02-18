@@ -369,7 +369,6 @@ export default function Home() {
           
           <div className="grid lg:grid-cols-2 gap-16 items-center text-left">
             <div>
-              <h2 className="text-3xl md:text-4xl font-bold font-display mb-6">Why Choose BondedWorks?</h2>
               <div className="space-y-8">
                 <FeatureItem 
                   title="Unmatched Accuracy" 
