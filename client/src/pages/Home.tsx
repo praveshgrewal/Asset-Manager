@@ -139,11 +139,15 @@ export default function Home() {
             >
               {/* Main Logo Image in Hero Section */}
               <div className="relative z-10 transform hover:scale-[1.02] transition-transform duration-500 flex justify-center">
-                <img 
-                  src="/images/home-hero-graphic.png" 
-                  alt="BondedWorks Hero Graphic" 
-                  className="w-full max-w-md h-auto drop-shadow-2xl rounded-2xl"
-                />
+                <div className="relative group">
+                  {/* Outer glow/shadow effect */}
+                  <div className="absolute -inset-4 bg-gradient-to-r from-primary/30 to-secondary/30 rounded-full blur-2xl opacity-75 group-hover:opacity-100 transition-opacity"></div>
+                  <img 
+                    src="/images/bonded-logo-glow-transparent.png" 
+                    alt="BondedWorks Logo" 
+                    className="relative w-full max-w-md h-auto drop-shadow-[0_20px_50px_rgba(20,184,166,0.3)]"
+                  />
+                </div>
               </div>
 
               {/* Decorative elements behind */}
