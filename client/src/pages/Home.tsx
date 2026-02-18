@@ -137,21 +137,28 @@ export default function Home() {
               transition={{ delay: 0.3, duration: 0.8 }}
               className="relative hidden lg:block"
             >
-              {/* Logo with Glass Layer Effect in Hero Section */}
+              {/* Logo with Amazing Glass Layer Effect in Hero Section */}
               <div className="relative z-10 flex justify-center group">
-                <div className="relative transform transition-all duration-700 hover:scale-105">
-                  {/* Glass Background Layer */}
-                  <div className="absolute inset-[-10%] bg-white/10 backdrop-blur-md rounded-2xl border border-white/20 shadow-2xl rotate-3 -z-10 group-hover:rotate-0 transition-transform duration-700"></div>
+                <div className="relative transform transition-all duration-1000 hover:scale-110">
+                  {/* Multiple Glass Layers for Depth */}
+                  <div className="absolute inset-[-15%] bg-white/5 backdrop-blur-xl rounded-[2rem] border border-white/20 shadow-[0_20px_50px_rgba(0,0,0,0.1)] -rotate-6 -z-20 group-hover:rotate-0 group-hover:inset-[-20%] transition-all duration-1000"></div>
+                  <div className="absolute inset-[-8%] bg-gradient-to-br from-white/20 to-transparent backdrop-blur-md rounded-3xl border border-white/30 shadow-2xl rotate-3 -z-10 group-hover:rotate-0 transition-all duration-700 delay-75"></div>
                   
-                  {/* The main logo */}
-                  <img 
-                    src="/images/bonded-logo-glow-transparent.png" 
-                    alt="BondedWorks Logo" 
-                    className="relative z-10 w-full max-w-md h-auto"
-                  />
+                  {/* The main logo with specialized shadow */}
+                  <div className="relative z-10 p-4">
+                    <img 
+                      src="/images/bonded-logo-glow-transparent.png" 
+                      alt="BondedWorks Logo" 
+                      className="w-full max-w-md h-auto drop-shadow-[0_10px_30px_rgba(20,184,166,0.4)]"
+                    />
+                  </div>
                   
-                  {/* Subtle ambient glow */}
-                  <div className="absolute inset-0 bg-teal-500/10 rounded-full blur-3xl -z-20"></div>
+                  {/* Floating particles/glows around the logo */}
+                  <div className="absolute -top-4 -right-4 w-12 h-12 bg-teal-400/20 rounded-full blur-xl animate-pulse"></div>
+                  <div className="absolute -bottom-6 -left-6 w-16 h-16 bg-emerald-400/20 rounded-full blur-xl animate-pulse delay-700"></div>
+                  
+                  {/* Deep ambient glow */}
+                  <div className="absolute inset-[-20%] bg-gradient-to-r from-teal-500/20 to-emerald-500/20 rounded-full blur-[80px] -z-30 opacity-50 group-hover:opacity-80 transition-opacity duration-1000"></div>
                 </div>
               </div>
 
