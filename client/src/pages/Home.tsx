@@ -363,8 +363,8 @@ export default function Home() {
         <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#ffffff33_1px,transparent_1px)] [background-size:16px_16px]"></div>
         
         <div className="container mx-auto px-4 md:px-6 relative z-10 text-center">
-          <h2 className="text-3xl md:text-5xl font-bold font-display mb-12 text-slate-900">
-            We're ready to grow <span className="text-gradient">your business...</span>
+          <h2 className="text-3xl md:text-5xl font-bold font-display mb-12 text-gradient">
+            We're ready to grow your business...
           </h2>
           
           <div className="grid lg:grid-cols-2 gap-16 items-center text-left">
