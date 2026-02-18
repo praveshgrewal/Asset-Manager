@@ -76,7 +76,7 @@ export function Navbar() {
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2 group">
             <div className="relative overflow-hidden">
-              <img src="/images/hsv-logo.png" alt="Bondedworks" className="h-12 w-auto group-hover:scale-105 transition-transform brightness-0 invert sepia(1) saturate(5) hue-rotate(10deg)" />
+              <img src="/images/hsv-logo.png" alt="BondedWorks" className="h-12 w-auto group-hover:scale-105 transition-transform brightness-0 invert sepia(1) saturate(5) hue-rotate(20deg) contrast(1.2)" />
             </div>
             <span className={cn("text-3xl font-extrabold font-display tracking-tight text-white")}>
               BondedWorks

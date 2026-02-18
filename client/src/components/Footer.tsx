@@ -8,7 +8,7 @@ export function Footer() {
           {/* Company Info */}
           <div>
             <div className="flex items-center gap-2 mb-6">
-              <img src="/images/hsv-logo.png" alt="BondedWorks" className="h-12 w-auto brightness-0 invert sepia(1) saturate(5) hue-rotate(10deg)" />
+              <img src="/images/hsv-logo.png" alt="BondedWorks" className="h-12 w-auto brightness-0 invert sepia(1) saturate(5) hue-rotate(20deg) contrast(1.2)" />
               <span className="text-2xl font-extrabold font-display text-white">BondedWorks</span>
             </div>
             <p className="text-slate-400 mb-6 leading-relaxed">
