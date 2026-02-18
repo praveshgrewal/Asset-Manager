@@ -217,7 +217,7 @@ export default function Home() {
             <p className="text-lg text-slate-600">Leading enterprises across various sectors trust BondedWorks for their HR and payroll excellence.</p>
           </div>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 items-center">
-            <div className="h-32 flex items-center justify-center p-4 bg-slate-50 rounded-xl border border-slate-100 transition-all overflow-hidden group">
+            <div className="h-40 flex items-center justify-center p-2 bg-slate-50 rounded-xl border border-slate-100 transition-all overflow-hidden group">
               <img 
                 src="https://images.velog.io/images/cromacampus2019/profile/13648330-c3ed-47f1-9031-f80aa83b8b4a/Croma-Campus-Social-Media-Work%20(1).png" 
                 alt="Croma Campus" 
@@ -228,7 +228,7 @@ export default function Home() {
                 }}
               />
             </div>
-            <div className="h-32 flex items-center justify-center p-4 bg-slate-50 rounded-xl border border-slate-100 transition-all overflow-hidden group">
+            <div className="h-40 flex items-center justify-center p-2 bg-slate-50 rounded-xl border border-slate-100 transition-all overflow-hidden group">
               <img 
                 src="https://static.wixstatic.com/media/ca476c_9535369b0e4e490b86fdc760eb993ccf~mv2.jpg" 
                 alt="ABGyan Overseas" 
@@ -239,7 +239,7 @@ export default function Home() {
                 }}
               />
             </div>
-            <div className="h-32 flex items-center justify-center p-4 bg-slate-50 rounded-xl border border-slate-100 transition-all overflow-hidden group">
+            <div className="h-40 flex items-center justify-center p-2 bg-slate-50 rounded-xl border border-slate-100 transition-all overflow-hidden group">
               <img 
                 src="https://yt3.googleusercontent.com/rPf2xMdTh4GbNpWCnKAUFHtJRuGEBC6w7JegQeWGkQo9BxHbLt7vI206YwBdtIAAzeqRR2mHe6g=s900-c-k-c0x00ffffff-no-rj" 
                 alt="TechPratham" 
@@ -250,7 +250,7 @@ export default function Home() {
                 }}
               />
             </div>
-            <div className="h-32 flex items-center justify-center p-4 bg-slate-50 rounded-xl border border-slate-100 transition-all overflow-hidden group">
+            <div className="h-40 flex items-center justify-center p-2 bg-slate-50 rounded-xl border border-slate-100 transition-all overflow-hidden group">
               <img 
                 src="https://xapotechsystems.com/images/xpotechsysytem.png" 
                 alt="XepoTech" 
@@ -261,7 +261,7 @@ export default function Home() {
                 }}
               />
             </div>
-            <div className="h-32 flex items-center justify-center p-4 bg-slate-50 rounded-xl border border-slate-100 transition-all overflow-hidden group">
+            <div className="h-40 flex items-center justify-center p-2 bg-slate-50 rounded-xl border border-slate-100 transition-all overflow-hidden group">
               <img 
                 src="/images/promien.png" 
                 alt="Promien Services" 
@@ -272,7 +272,7 @@ export default function Home() {
                 }}
               />
             </div>
-            <div className="h-32 flex items-center justify-center p-4 bg-slate-50 rounded-xl border border-slate-100 transition-all overflow-hidden group">
+            <div className="h-40 flex items-center justify-center p-2 bg-slate-50 rounded-xl border border-slate-100 transition-all overflow-hidden group">
               <img 
                 src="/images/pradyumna.png" 
                 alt="Pradyumna Info Tech" 
@@ -292,7 +292,7 @@ export default function Home() {
         <div className="container mx-auto px-4 md:px-6">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div className="grid grid-cols-2 gap-4">
-              <div className="h-40 flex items-center justify-center p-6 bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden">
+              <div className="h-48 flex items-center justify-center p-2 bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden">
               <img 
                 src="/images/keka.png" 
                 alt="Keka" 
@@ -303,7 +303,7 @@ export default function Home() {
                 }}
               />
             </div>
-            <div className="h-40 flex items-center justify-center p-6 bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden">
+            <div className="h-48 flex items-center justify-center p-2 bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden">
               <img 
                 src="/images/zoho.png" 
                 alt="Zoho" 
@@ -314,7 +314,7 @@ export default function Home() {
                 }}
               />
             </div>
-            <div className="h-40 flex items-center justify-center p-6 bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden">
+            <div className="h-48 flex items-center justify-center p-2 bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden">
               <img 
                 src="/images/mynd.png" 
                 alt="MYND" 
@@ -325,7 +325,7 @@ export default function Home() {
                 }}
               />
             </div>
-            <div className="h-40 flex items-center justify-center p-6 bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden">
+            <div className="h-48 flex items-center justify-center p-2 bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden">
               <img 
                 src="/images/greythr.png" 
                 alt="greytHR" 
