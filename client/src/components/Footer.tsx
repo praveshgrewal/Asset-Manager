@@ -8,8 +8,7 @@ export function Footer() {
           {/* Company Info */}
           <div>
             <div className="flex items-center gap-2 mb-6">
-              <img src="/images/hsv-logo.png" alt="BondedWorks" className="h-12 w-auto brightness-0 invert sepia(1) saturate(5) hue-rotate(20deg) brightness(1.2) contrast(1.2)" />
-              <span className="text-2xl font-extrabold font-display text-white">BondedWorks</span>
+              <img src="/images/bonded-logo-gold.png" alt="BondedWorks" className="h-16 w-auto" />
             </div>
             <p className="text-slate-400 mb-6 leading-relaxed">
               Delivering expert payroll, HR management, and compliance solutions — we automate your processes so you can focus on scaling.
