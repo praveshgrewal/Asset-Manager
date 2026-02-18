@@ -140,7 +140,7 @@ export default function Home() {
               {/* Main Logo Image in Hero Section */}
               <div className="relative z-10 transform hover:scale-[1.02] transition-transform duration-500 flex justify-center">
                 <img 
-                  src="/images/bonded-logo-glow.png" 
+                  src="/images/bonded-logo-glow-transparent.png" 
                   alt="BondedWorks Logo" 
                   className="w-full max-w-md h-auto drop-shadow-2xl"
                 />
