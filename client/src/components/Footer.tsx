@@ -7,8 +7,12 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
           {/* Company Info */}
           <div>
-            <div className="flex items-center gap-2 mb-6">
-              <img src="/images/bonded-logo-glow-transparent.png" alt="BondedWorks" className="h-20 w-auto" />
+            <div className="flex items-center gap-3 mb-6">
+              <img src="/images/bonded-logo-glow-transparent.png" alt="BondedWorks" className="h-12 w-auto" />
+              <div className="flex flex-col leading-none">
+                <span className="text-white font-bold text-xl tracking-tight font-display">BONDED</span>
+                <span className="text-white font-bold text-xl tracking-tight font-display">WORKS</span>
+              </div>
             </div>
             <p className="text-slate-400 mb-6 leading-relaxed">
               Delivering expert payroll, HR management, and compliance solutions — we automate your processes so you can focus on scaling.
