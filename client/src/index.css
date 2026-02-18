@@ -52,7 +52,7 @@
 
 @layer utilities {
   .text-gradient {
-    @apply bg-clip-text text-transparent bg-gradient-to-br from-primary via-secondary to-primary bg-[length:200%_auto] animate-gradient;
+    @apply bg-clip-text text-transparent bg-gradient-to-br from-primary via-secondary to-primary bg-[length:200%_auto] animate-gradient-shift;
   }
   
   .bg-gradient-brand {
@@ -64,7 +64,7 @@
   }
 }
 
-@keyframes gradient {
+@keyframes gradient-shift {
   0% { background-position: 0% 50%; }
   50% { background-position: 100% 50%; }
   100% { background-position: 0% 50%; }
