@@ -137,12 +137,12 @@ export default function Home() {
               transition={{ delay: 0.3, duration: 0.8 }}
               className="relative hidden lg:block"
             >
-              {/* Main Illustration Image in Hero Section */}
-              <div className="relative z-10 transform hover:scale-[1.02] transition-transform duration-500">
+              {/* Main Logo Image in Hero Section */}
+              <div className="relative z-10 transform hover:scale-[1.02] transition-transform duration-500 flex justify-center">
                 <img 
-                  src="/images/hero-illustration.png" 
-                  alt="Bondedworks HR & Payroll Illustration" 
-                  className="w-full h-auto drop-shadow-2xl"
+                  src="/images/bonded-logo-gold.png" 
+                  alt="BondedWorks Logo" 
+                  className="w-full max-w-md h-auto drop-shadow-2xl brightness-110 contrast-110"
                 />
               </div>
 
