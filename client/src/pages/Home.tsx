@@ -396,7 +396,7 @@ export default function Home() {
                 />
               </div>
             </div>
-            <div className="relative space-y-6">
+            <div className="relative space-y-12">
               <div className="bg-slate-800 p-8 rounded-3xl border border-slate-700 shadow-2xl">
                 <blockquote className="text-xl md:text-2xl font-medium leading-relaxed mb-6 italic text-slate-200">
                   "Partnering with BondedWorks transformed our HR operations. We reduced our administrative overhead by 40% and improved compliance significantly."
