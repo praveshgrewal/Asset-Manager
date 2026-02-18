@@ -320,13 +320,9 @@ export default function Home() {
             </div>
             <div className="h-48 flex items-center justify-center p-2 bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden">
               <img 
-                src="/images/mynd.png" 
+                src="/images/logo-mynd.png" 
                 alt="MYND" 
-                className="max-h-full w-full object-contain" 
-                onError={(e) => {
-                  const target = e.target as HTMLImageElement;
-                  target.src = "https://placehold.jp/24/0d9488/ffffff/200x80.png?text=MYND";
-                }}
+                className="max-h-[60%] w-[60%] object-contain" 
               />
             </div>
             <div className="h-48 flex items-center justify-center p-2 bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden">
