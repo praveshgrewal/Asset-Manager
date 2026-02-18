@@ -73,10 +73,9 @@ export function Navbar() {
     >
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex items-center justify-between">
-          {/* Logo */}
           <Link href="/" className="flex items-center gap-2 group">
             <div className="relative overflow-hidden flex items-center">
-              <img src="/images/bonded-logo-gold.png" alt="BondedWorks" className="h-16 w-auto group-hover:scale-105 transition-transform brightness-125 contrast-125" />
+              <img src="/images/bonded-logo-full.png" alt="BondedWorks" className="h-16 w-auto group-hover:scale-105 transition-transform" />
             </div>
           </Link>
 
