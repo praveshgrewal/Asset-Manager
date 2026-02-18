@@ -66,8 +66,8 @@ export function Navbar() {
       className={cn(
         "fixed top-0 left-0 right-0 z-50 transition-all duration-300 border-b",
         isScrolled
-          ? "bg-white/95 backdrop-blur-md shadow-md border-slate-200 py-3"
-          : "bg-white py-5 border-transparent",
+          ? "bg-white/80 backdrop-blur-md shadow-md border-slate-200 py-3"
+          : "bg-transparent py-5 border-transparent",
         mobileMenuOpen && "bg-white h-screen md:h-auto"
       )}
     >
@@ -92,7 +92,10 @@ export function Navbar() {
                 {item.dropdown ? (
                   <div className="relative">
                     <button 
-                      className="flex items-center gap-1 text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors py-2"
+                      className={cn(
+                        "flex items-center gap-1 text-sm font-medium transition-colors py-2",
+                        isScrolled ? "text-slate-600 hover:text-slate-900" : "text-white/80 hover:text-white"
+                      )}
                     >
                       {item.name}
                       <svg className={cn("w-4 h-4 transition-transform", activeDropdown === item.name && "rotate-180")} viewBox="0 0 20 20" fill="currentColor">
@@ -117,7 +120,12 @@ export function Navbar() {
                 ) : (
                   <a
                     href={item.href}
-                    className="text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors relative after:content-[''] after:absolute after:left-0 after:bottom-[-4px] after:w-0 after:h-0.5 after:bg-slate-900 after:transition-all hover:after:w-full"
+                    className={cn(
+                      "text-sm font-medium transition-colors relative after:content-[''] after:absolute after:left-0 after:bottom-[-4px] after:w-0 after:h-0.5 after:transition-all hover:after:w-full",
+                      isScrolled 
+                        ? "text-slate-600 hover:text-slate-900 after:bg-slate-900" 
+                        : "text-white/80 hover:text-white after:bg-white"
+                    )}
                   >
                     {item.name}
                   </a>
@@ -130,8 +138,8 @@ export function Navbar() {
           <div className="hidden md:flex items-center gap-3 lg:gap-4">
             <DropdownMenu>
               <DropdownMenuTrigger asChild>
-                <button className="flex items-center justify-center h-10 w-16 bg-slate-50 hover:bg-slate-100 rounded-full border border-slate-200 shadow-sm transition-all group/expert">
-                  <Phone className="w-5 h-5 text-slate-700 group-hover:scale-110 transition-transform" />
+                <button className="flex items-center justify-center h-10 w-16 bg-white/10 hover:bg-white/20 backdrop-blur-sm rounded-full border border-white/20 shadow-sm transition-all group/expert">
+                  <Phone className={cn("w-5 h-5 transition-transform group-hover:scale-110", isScrolled ? "text-slate-700" : "text-white")} />
                 </button>
               </DropdownMenuTrigger>
               <DropdownMenuContent align="end" className="bg-white border-slate-100 p-2 min-w-[120px] shadow-xl rounded-2xl animate-in fade-in zoom-in-95 duration-200">
@@ -170,7 +178,7 @@ export function Navbar() {
           </div>
 
           <button
-            className="md:hidden p-2 text-slate-900"
+            className={cn("md:hidden p-2 transition-colors", isScrolled ? "text-slate-900" : "text-white")}
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
           >
             {mobileMenuOpen ? <X /> : <Menu />}
