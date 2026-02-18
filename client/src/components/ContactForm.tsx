@@ -128,7 +128,7 @@ export function ContactForm() {
               <FormItem>
                 <FormLabel>Message (Optional)</FormLabel>
                 <FormControl>
-                  <Textarea placeholder="Tell us about your requirements..." className="min-h-[120px] rounded-lg bg-gray-50 border-transparent focus:bg-white focus:border-primary transition-all resize-none" {...field} />
+                  <Textarea placeholder="Tell us about your requirements..." className="min-h-[120px] rounded-lg bg-gray-50 border-transparent focus:bg-white focus:border-primary transition-all resize-none" {...field} value={field.value ?? ""} />
                 </FormControl>
                 <FormMessage />
               </FormItem>
