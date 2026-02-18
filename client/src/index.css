@@ -3,36 +3,36 @@
 @tailwind utilities;
 
 :root {
-  /* Ultra-Modern High-Contrast Dark-First Theme */
-  --primary: 190 90% 50%; /* Vibrant Cyan */
-  --primary-foreground: 222 47% 11%;
+  /* Clean & Elegant Light Theme - Teal & Blue Focus */
+  --primary: 175 84% 32%; /* Teal 700 */
+  --primary-foreground: 0 0% 100%;
   
-  --secondary: 260 80% 65%; /* Electric Violet */
+  --secondary: 221 83% 53%; /* Blue 600 */
   --secondary-foreground: 0 0% 100%;
   
-  --accent: 190 100% 10%; /* Deep Cyan Glow */
-  --accent-foreground: 190 90% 50%;
+  --accent: 175 70% 96%; /* Teal 50 */
+  --accent-foreground: 175 84% 32%;
 
-  --background: 222 47% 4%; /* Near Black Deep Navy */
-  --foreground: 210 40% 98%;
+  --background: 210 40% 98%; /* Very Light Blue-Gray */
+  --foreground: 222 47% 11%;
 
-  --muted: 222 47% 12%;
-  --muted-foreground: 215 20% 65%;
+  --muted: 210 40% 96%;
+  --muted-foreground: 215 16% 47%;
 
-  --card: 222 47% 6%;
-  --card-foreground: 210 40% 98%;
+  --card: 0 0% 100%;
+  --card-foreground: 222 47% 11%;
 
-  --border: 222 47% 15%;
-  --input: 222 47% 15%;
-  --ring: 190 90% 50%;
+  --border: 214 32% 91%;
+  --input: 214 32% 91%;
+  --ring: 175 84% 32%;
 
   --destructive: 0 84% 60%;
   --destructive-foreground: 210 40% 98%;
 
-  --radius: 1rem;
+  --radius: 0.75rem;
 
   --font-sans: 'Inter', sans-serif;
-  --font-display: 'Plus Jakarta Sans', sans-serif;
+  --font-display: 'DM Sans', sans-serif;
 }
 
 @layer base {
@@ -40,10 +40,8 @@
     @apply border-border;
   }
   body {
-    @apply bg-background text-foreground antialiased font-sans selection:bg-primary/30 selection:text-primary;
-    background-image: 
-      radial-gradient(at 0% 0%, hsla(190, 90%, 50%, 0.05) 0px, transparent 50%),
-      radial-gradient(at 100% 0%, hsla(260, 80%, 65%, 0.05) 0px, transparent 50%);
+    @apply bg-background text-foreground antialiased font-sans selection:bg-primary/20 selection:text-primary;
+    background-image: none;
   }
   h1, h2, h3, h4, h5, h6 {
     @apply font-display tracking-tight font-bold;
@@ -52,15 +50,15 @@
 
 @layer utilities {
   .text-gradient {
-    @apply bg-clip-text text-transparent bg-gradient-to-br from-primary via-secondary to-primary bg-[length:200%_auto] animate-gradient-shift;
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary;
   }
   
   .bg-gradient-brand {
-    @apply bg-gradient-to-br from-primary to-secondary shadow-[0_0_20px_rgba(190,90,50,0.3)] hover:shadow-[0_0_30px_rgba(190,90,50,0.5)] transition-shadow duration-500;
+    @apply bg-gradient-to-r from-primary to-secondary shadow-lg shadow-primary/20;
   }
 
   .glass-card {
-    @apply bg-card/50 backdrop-blur-xl border border-white/5 hover:border-white/10 transition-all duration-500;
+    @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-xl;
   }
 }
 
