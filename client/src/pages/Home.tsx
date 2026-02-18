@@ -137,15 +137,24 @@ export default function Home() {
               transition={{ delay: 0.3, duration: 0.8 }}
               className="relative hidden lg:block"
             >
-              {/* Logo with Amazing Shadow Effect in Hero Section */}
-              <div className="relative z-10 transform hover:scale-[1.05] transition-transform duration-700 flex justify-center group">
-                <div className="absolute -inset-1 bg-gradient-to-r from-teal-500/40 to-emerald-500/40 rounded-full blur-2xl opacity-50 group-hover:opacity-100 transition duration-1000 group-hover:duration-200"></div>
-                <div className="relative p-8 rounded-full">
+              {/* Logo with Transparent Tilted Shadow Effect in Hero Section */}
+              <div className="relative z-10 flex justify-center group">
+                <div className="relative transform transition-all duration-700 hover:scale-105 perspective-1000">
+                  {/* The main logo */}
                   <img 
                     src="/images/bonded-logo-glow-transparent.png" 
                     alt="BondedWorks Logo" 
-                    className="w-full max-w-md h-auto drop-shadow-[0_0_50px_rgba(20,184,166,0.5)]"
+                    className="relative z-10 w-full max-w-md h-auto"
                   />
+                  {/* The transparent tilted shadow/reflection */}
+                  <img 
+                    src="/images/bonded-logo-glow-transparent.png" 
+                    alt="" 
+                    role="presentation"
+                    className="absolute top-[10%] left-[5%] w-full max-w-md h-auto opacity-20 blur-[2px] transform -rotate-12 -skew-x-12 -translate-z-10 pointer-events-none"
+                  />
+                  {/* Subtle ambient glow */}
+                  <div className="absolute inset-0 bg-teal-500/5 rounded-full blur-3xl -z-10"></div>
                 </div>
               </div>
 
