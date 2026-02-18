@@ -137,24 +137,21 @@ export default function Home() {
               transition={{ delay: 0.3, duration: 0.8 }}
               className="relative hidden lg:block"
             >
-              {/* Logo with Transparent Tilted Shadow Effect in Hero Section */}
+              {/* Logo with Glass Layer Effect in Hero Section */}
               <div className="relative z-10 flex justify-center group">
-                <div className="relative transform transition-all duration-700 hover:scale-105 perspective-1000">
+                <div className="relative transform transition-all duration-700 hover:scale-105">
+                  {/* Glass Background Layer */}
+                  <div className="absolute inset-[-10%] bg-white/10 backdrop-blur-md rounded-2xl border border-white/20 shadow-2xl rotate-3 -z-10 group-hover:rotate-0 transition-transform duration-700"></div>
+                  
                   {/* The main logo */}
                   <img 
                     src="/images/bonded-logo-glow-transparent.png" 
                     alt="BondedWorks Logo" 
                     className="relative z-10 w-full max-w-md h-auto"
                   />
-                  {/* The transparent tilted shadow/reflection */}
-                  <img 
-                    src="/images/bonded-logo-glow-transparent.png" 
-                    alt="" 
-                    role="presentation"
-                    className="absolute top-[10%] left-[5%] w-full max-w-md h-auto opacity-20 blur-[2px] transform -rotate-12 -skew-x-12 -translate-z-10 pointer-events-none"
-                  />
+                  
                   {/* Subtle ambient glow */}
-                  <div className="absolute inset-0 bg-teal-500/5 rounded-full blur-3xl -z-10"></div>
+                  <div className="absolute inset-0 bg-teal-500/10 rounded-full blur-3xl -z-20"></div>
                 </div>
               </div>
 
