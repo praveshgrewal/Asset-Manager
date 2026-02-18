@@ -138,16 +138,21 @@ export default function Home() {
               className="relative hidden lg:block"
             >
               {/* Main Logo Image in Hero Section */}
-              <div className="relative z-10 transform hover:scale-[1.02] transition-transform duration-500 flex justify-center">
-                <img 
-                  src="/images/home-hero-graphic-new.png" 
-                  alt="BondedWorks Hero Graphic" 
-                  className="w-full max-w-md h-auto drop-shadow-2xl rounded-2xl"
-                />
+              <div className="relative z-10 transform hover:scale-[1.05] transition-transform duration-700 flex justify-center group">
+                <div className="absolute -inset-1 bg-gradient-to-r from-teal-500 to-emerald-500 rounded-2xl blur opacity-25 group-hover:opacity-50 transition duration-1000 group-hover:duration-200"></div>
+                <div className="relative bg-white/5 backdrop-blur-sm border border-white/10 p-2 rounded-2xl shadow-2xl">
+                  <img 
+                    src="/images/home-hero-graphic-new.png" 
+                    alt="BondedWorks Hero Graphic" 
+                    className="w-full max-w-md h-auto rounded-xl drop-shadow-[0_0_25px_rgba(20,184,166,0.3)]"
+                  />
+                </div>
               </div>
 
-              {/* Decorative elements behind */}
-              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-gradient-to-br from-primary/10 to-secondary/10 rounded-full -z-10 blur-3xl opacity-60"></div>
+              {/* Enhanced Decorative elements behind */}
+              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[140%] h-[140%] bg-gradient-to-br from-teal-500/20 via-primary/10 to-emerald-500/20 rounded-full -z-10 blur-[100px] animate-pulse"></div>
+              <div className="absolute -top-10 -right-10 w-32 h-32 bg-teal-400/10 rounded-full blur-3xl animate-bounce duration-[5000ms]"></div>
+              <div className="absolute -bottom-10 -left-10 w-40 h-40 bg-emerald-400/10 rounded-full blur-3xl animate-bounce duration-[7000ms]"></div>
             </motion.div>
           </div>
         </div>
