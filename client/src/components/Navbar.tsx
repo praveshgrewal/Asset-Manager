@@ -130,8 +130,8 @@ export function Navbar() {
           <div className="hidden md:flex items-center gap-3 lg:gap-4">
             <DropdownMenu>
               <DropdownMenuTrigger asChild>
-                <button className="flex items-center justify-center h-10 w-20 bg-slate-800/50 hover:bg-slate-800 rounded-full border border-teal-500/50 transition-all group/expert">
-                  <Phone className="w-5 h-5 text-teal-400 group-hover:scale-110 transition-transform" />
+                <button className="flex items-center justify-center h-10 w-16 bg-white hover:bg-slate-100 rounded-full border border-slate-200 shadow-sm transition-all group/expert">
+                  <Phone className="w-5 h-5 text-slate-900 group-hover:scale-110 transition-transform" />
                 </button>
               </DropdownMenuTrigger>
               <DropdownMenuContent align="end" className="bg-slate-900/95 backdrop-blur-md border-slate-800 p-2 min-w-[120px] shadow-2xl rounded-2xl animate-in fade-in zoom-in-95 duration-200">
@@ -139,10 +139,10 @@ export function Navbar() {
                   <DropdownMenuItem asChild className="p-0 focus:bg-transparent">
                     <a 
                       href="tel:9873996785" 
-                      className="flex items-center justify-center h-12 w-12 rounded-xl bg-slate-800 hover:bg-teal-500/20 transition-all group/call border border-slate-700 hover:border-teal-500/50"
+                      className="flex items-center justify-center h-12 w-12 rounded-xl bg-slate-800 hover:bg-teal-500 transition-all group/call border border-slate-700 hover:border-teal-400"
                       title="Call Expert"
                     >
-                      <Phone className="w-5 h-5 text-teal-400" />
+                      <Phone className="w-5 h-5 text-teal-400 group-hover:text-white" />
                     </a>
                   </DropdownMenuItem>
                   
@@ -151,10 +151,10 @@ export function Navbar() {
                       href="https://wa.me/919873996785" 
                       target="_blank" 
                       rel="noopener noreferrer"
-                      className="flex items-center justify-center h-12 w-12 rounded-xl bg-slate-800 hover:bg-green-500/20 transition-all group/wa border border-slate-700 hover:border-green-500/50"
+                      className="flex items-center justify-center h-12 w-12 rounded-xl bg-slate-800 hover:bg-green-500 transition-all group/wa border border-slate-700 hover:border-green-400"
                       title="WhatsApp"
                     >
-                      <MessageSquare className="w-5 h-5 text-green-400" />
+                      <MessageSquare className="w-5 h-5 text-green-400 group-hover:text-white" />
                     </a>
                   </DropdownMenuItem>
                 </div>
