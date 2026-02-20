@@ -140,7 +140,7 @@ export function Navbar() {
                 <div className="flex flex-row gap-2">
                   <DropdownMenuItem asChild className="p-0 focus:bg-transparent">
                     <a 
-                      href="tel:9873996785" 
+                      href="tel:+919873996785" 
                       className="flex items-center justify-center h-12 w-12 rounded-xl bg-slate-800 hover:bg-teal-500/20 transition-all group/call border border-slate-700 hover:border-teal-500/50"
                       title="Call Expert"
                     >
@@ -214,7 +214,7 @@ export function Navbar() {
           
           <div className="mt-auto pt-10 pb-8 flex flex-col gap-4">
             <div className="grid grid-cols-2 gap-4">
-              <a href="tel:9873996785" className="flex flex-col items-center justify-center p-4 bg-slate-800 rounded-2xl border border-slate-700">
+              <a href="tel:+919873996785" className="flex flex-col items-center justify-center p-4 bg-slate-800 rounded-2xl border border-slate-700">
                 <Phone className="w-6 h-6 text-teal-400 mb-2" />
                 <span className="text-white font-bold text-sm">Call Now</span>
               </a>

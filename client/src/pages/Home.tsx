@@ -115,7 +115,7 @@ export default function Home() {
                   </DropdownMenuTrigger>
                   <DropdownMenuContent align="start" className="bg-slate-800 border-slate-700 text-slate-200 w-48 mt-2">
                     <DropdownMenuItem asChild className="hover:bg-slate-700 focus:bg-slate-700 cursor-pointer">
-                      <a href="tel:9873996785" className="flex items-center gap-2 w-full p-3">
+                      <a href="tel:+919873996785" className="flex items-center gap-2 w-full p-3">
                         <Phone className="w-4 h-4 text-teal-400" />
                         <span className="font-medium">Call Now</span>
                       </a>
