@@ -141,15 +141,15 @@ export default function Home() {
               <div className="relative z-10 flex justify-center group">
                 <div className="relative transform transition-all duration-1000 hover:scale-110">
                   {/* Multiple Glass Layers for Depth */}
-                  <div className="absolute inset-[-15%] bg-white/5 backdrop-blur-xl rounded-[2rem] border border-white/20 shadow-[0_20px_50px_rgba(0,0,0,0.1)] -rotate-6 -z-20 group-hover:rotate-0 group-hover:inset-[-20%] transition-all duration-1000"></div>
-                  <div className="absolute inset-[-8%] bg-gradient-to-br from-white/20 to-transparent backdrop-blur-md rounded-3xl border border-white/30 shadow-2xl rotate-3 -z-10 group-hover:rotate-0 transition-all duration-700 delay-75"></div>
+                  <div className="absolute inset-0 bg-white/10 backdrop-blur-xl rounded-3xl border border-white/20 shadow-2xl -rotate-3 -z-20 group-hover:rotate-0 transition-all duration-1000"></div>
+                  <div className="absolute inset-0 bg-gradient-to-br from-white/20 to-transparent backdrop-blur-md rounded-3xl border border-white/30 shadow-xl rotate-3 -z-10 group-hover:rotate-0 transition-all duration-700 delay-75"></div>
                   
                   {/* The main logo with specialized shadow */}
-                  <div className="relative z-10 p-4">
+                  <div className="relative z-10 p-6">
                     <img 
                       src="/images/bonded-logo-glow-transparent.png" 
                       alt="BondedWorks Logo" 
-                      className="w-full max-w-[280px] h-auto drop-shadow-[0_10px_30px_rgba(234,179,8,0.4)] group-hover:scale-105 transition-transform duration-1000"
+                      className="w-full max-w-[320px] h-auto drop-shadow-[0_0_30px_rgba(234,179,8,0.5)] group-hover:scale-105 transition-transform duration-1000 rounded-2xl"
                     />
                   </div>
                   
