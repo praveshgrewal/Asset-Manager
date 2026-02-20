@@ -10,7 +10,7 @@ export function Footer() {
             <div className="flex items-center gap-3 mb-6">
               <img src="/images/bonded-logo-glow-transparent.png" alt="BondedWorks" className="h-12 w-auto" />
               <div className="flex items-center">
-                <span className="text-white font-bold text-xl tracking-tight font-display">BONDEDWORKS</span>
+                <span className="text-white font-bold text-xl tracking-tight font-display">BondedWorks</span>
               </div>
             </div>
             <p className="text-slate-400 mb-6 leading-relaxed">
