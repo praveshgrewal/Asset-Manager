@@ -36,7 +36,7 @@ const navItems = [
     ]
   },
   { name: "About us", href: "/#about" },
-  { name: "Contact", href: "/#contact" },
+  { name: "Contact us", href: "/#contact" },
 ];
 
 export function Navbar() {
