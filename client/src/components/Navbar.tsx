@@ -78,8 +78,7 @@ export function Navbar() {
               <img src="/images/bonded-logo-glow-transparent.png" alt="BondedWorks" className="h-10 w-auto group-hover:scale-105 transition-transform" />
             </div>
             <div className="flex items-center">
-              <span className="text-white font-bold text-xl tracking-tight font-display">BONDED</span>
-              <span className="text-white font-bold text-xl tracking-tight font-display">WORKS</span>
+              <span className="text-white font-bold text-xl tracking-tight font-display">BONDEDWORKS</span>
             </div>
           </Link>
 
