@@ -247,7 +247,7 @@ export default function Home() {
                 className="max-h-full w-full object-contain transition-transform duration-300 group-hover:scale-110" 
               />
             </div>
-            <div className="h-28 flex items-center justify-center p-4 bg-white rounded-xl border border-slate-100 shadow-sm transition-all overflow-hidden group">
+            <div className="h-28 flex items-center justify-center p-2 bg-white rounded-xl border border-slate-100 shadow-sm transition-all overflow-hidden group">
               <img 
                 src="/images/logo-tragolive.png" 
                 alt="Tragolive" 
