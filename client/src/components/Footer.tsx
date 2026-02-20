@@ -53,7 +53,7 @@ export function Footer() {
             <ul className="space-y-4 text-slate-400">
               <li className="flex items-start gap-3">
                 <MapPin className="w-5 h-5 text-teal-500 mt-1 shrink-0" />
-                <span>G-Block<br />Sector 3<br />Uttar Pradesh, 201301</span>
+                <span>Sector 3, Noida<br />Uttar Pradesh 201301</span>
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="w-5 h-5 text-teal-500 shrink-0" />
