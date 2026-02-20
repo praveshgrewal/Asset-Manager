@@ -79,7 +79,7 @@ export function Navbar() {
             </div>
             <div className="flex items-center">
               <span className="text-white font-bold text-xl tracking-tight font-display">BONDED</span>
-              <span className="text-white font-bold text-xl tracking-tight font-display">WORK</span>
+              <span className="text-white font-bold text-xl tracking-tight font-display">WORKS</span>
             </div>
           </Link>
 
