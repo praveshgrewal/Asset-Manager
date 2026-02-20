@@ -249,8 +249,8 @@ export default function Home() {
             </div>
             <div className="h-40 flex items-center justify-center p-6 bg-white rounded-xl border border-slate-100 shadow-sm transition-all overflow-hidden group">
               <img 
-                src="/images/logo-techpratham.png" 
-                alt="TechPratham" 
+                src="/images/logo-tragolive.png" 
+                alt="Tragolive" 
                 className="max-h-full w-full object-contain transition-transform duration-300 group-hover:scale-110" 
               />
             </div>
