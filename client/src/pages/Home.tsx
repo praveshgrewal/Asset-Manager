@@ -149,7 +149,7 @@ export default function Home() {
                     <img 
                       src="/images/bonded-logo-glow-transparent.png" 
                       alt="BondedWorks Logo" 
-                      className="w-full max-w-md h-auto drop-shadow-[0_10px_30px_rgba(20,184,166,0.4)]"
+                      className="w-full max-w-[280px] h-auto drop-shadow-[0_10px_30px_rgba(234,179,8,0.4)] group-hover:scale-105 transition-transform duration-1000"
                     />
                   </div>
                   
