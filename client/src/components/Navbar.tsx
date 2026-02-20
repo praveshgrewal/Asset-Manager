@@ -77,6 +77,9 @@ export function Navbar() {
             <div className="relative overflow-hidden flex items-center pt-1">
               <img src="/images/bonded-logo-header-footer.png" alt="BondedWorks" className="h-10 w-auto group-hover:scale-105 transition-transform" />
             </div>
+            <div className="flex items-center">
+              <span className="text-white font-bold text-xl tracking-tight font-display">BondedWorks</span>
+            </div>
           </Link>
 
           {/* Desktop Nav */}
