@@ -11,7 +11,7 @@ export function Footer() {
               <img src="/images/bonded-logo-glow-transparent.png" alt="BondedWorks" className="h-12 w-auto" />
               <div className="flex items-center">
                 <span className="text-white font-bold text-xl tracking-tight font-display">BONDED</span>
-                <span className="text-white font-bold text-xl tracking-tight font-display">WORKS</span>
+                <span className="text-white font-bold text-xl tracking-tight font-display">WORK</span>
               </div>
             </div>
             <p className="text-slate-400 mb-6 leading-relaxed">
@@ -69,7 +69,7 @@ export function Footer() {
         </div>
 
         <div className="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-slate-500">
-          <p>© {new Date().getFullYear()} BondedWorks. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} BondedWork. All rights reserved.</p>
           <p>Designed for Excellence.</p>
         </div>
       </div>

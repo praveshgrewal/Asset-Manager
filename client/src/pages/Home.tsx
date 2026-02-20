@@ -230,7 +230,7 @@ export default function Home() {
         <div className="container mx-auto px-4 md:px-6">
           <div className="text-center max-w-3xl mx-auto mb-16">
             <h2 className="text-3xl md:text-4xl font-bold font-display text-slate-900 mb-4">Trusted Market Leaders</h2>
-            <p className="text-lg text-slate-600">Leading enterprises across various sectors trust BondedWorks for their HR and payroll excellence.</p>
+            <p className="text-lg text-slate-600">Leading enterprises across various sectors trust BondedWork for their HR and payroll excellence.</p>
           </div>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 items-center">
             <div className="h-40 flex items-center justify-center p-2 bg-slate-50 rounded-xl border border-slate-100 transition-all overflow-hidden group">
@@ -395,7 +395,7 @@ export default function Home() {
             <div className="relative space-y-12">
               <div className="bg-slate-800 p-8 rounded-3xl border border-slate-700 shadow-2xl">
                 <blockquote className="text-xl md:text-2xl font-medium leading-relaxed mb-6 italic text-slate-200">
-                  "The transition to BondedWorks' payroll system was seamless. Their attention to compliance and accuracy has given us complete peace of mind."
+                  "The transition to BondedWork's payroll system was seamless. Their attention to compliance and accuracy has given us complete peace of mind."
                 </blockquote>
                 <div className="flex items-center gap-4">
                   <div className="h-12 w-12 rounded-full bg-teal-500/20 border border-teal-500/30 flex items-center justify-center font-bold text-lg text-teal-400">P</div>
@@ -408,7 +408,7 @@ export default function Home() {
 
               <div className="bg-slate-800 p-8 rounded-3xl border border-slate-700 shadow-2xl">
                 <blockquote className="text-xl md:text-2xl font-medium leading-relaxed mb-6 italic text-slate-200">
-                  "BondedWorks has transformed our HR operations. Their platform is intuitive, and their support team is exceptionally responsive and knowledgeable."
+                  "BondedWork has transformed our HR operations. Their platform is intuitive, and their support team is exceptionally responsive and knowledgeable."
                 </blockquote>
                 <div className="flex items-center gap-4">
                   <div className="h-12 w-12 rounded-full bg-teal-500/20 border border-teal-500/30 flex items-center justify-center font-bold text-lg text-teal-400">S</div>
