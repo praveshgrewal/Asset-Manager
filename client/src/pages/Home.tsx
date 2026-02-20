@@ -462,6 +462,22 @@ export default function Home() {
                   </div>
                 </div>
               </div>
+
+              {/* Added Contact Illustration */}
+              <motion.div 
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.8, delay: 0.2 }}
+                className="mt-12 relative"
+              >
+                <div className="absolute inset-0 bg-gradient-to-tr from-primary/10 to-secondary/10 blur-3xl -z-10 rounded-full"></div>
+                <img 
+                  src="/images/contact-illustration.png" 
+                  alt="HR Professional" 
+                  className="w-full max-w-lg mx-auto h-auto rounded-2xl shadow-2xl border border-white/20"
+                />
+              </motion.div>
             </div>
 
             <div ref={contactRef}>
