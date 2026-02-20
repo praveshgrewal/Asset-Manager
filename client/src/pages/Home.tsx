@@ -235,46 +235,30 @@ export default function Home() {
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 items-center">
             <div className="h-40 flex items-center justify-center p-2 bg-slate-50 rounded-xl border border-slate-100 transition-all overflow-hidden group">
               <img 
-                src="https://images.velog.io/images/cromacampus2019/profile/13648330-c3ed-47f1-9031-f80aa83b8b4a/Croma-Campus-Social-Media-Work%20(1).png" 
+                src="/images/logo-croma.png" 
                 alt="Croma Campus" 
                 className="max-h-full w-full object-contain transition-transform duration-300 group-hover:scale-110" 
-                onError={(e) => {
-                  const target = e.target as HTMLImageElement;
-                  target.src = "https://placehold.jp/24/64748b/ffffff/200x80.png?text=Croma+Campus";
-                }}
               />
             </div>
             <div className="h-40 flex items-center justify-center p-2 bg-slate-50 rounded-xl border border-slate-100 transition-all overflow-hidden group">
               <img 
-                src="https://static.wixstatic.com/media/ca476c_9535369b0e4e490b86fdc760eb993ccf~mv2.jpg" 
+                src="/images/logo-abgyan.png" 
                 alt="ABGyan Overseas" 
                 className="max-h-full w-full object-contain transition-transform duration-300 group-hover:scale-110" 
-                onError={(e) => {
-                  const target = e.target as HTMLImageElement;
-                  target.src = "https://placehold.jp/24/64748b/ffffff/200x80.png?text=ABGyan";
-                }}
               />
             </div>
             <div className="h-40 flex items-center justify-center p-2 bg-slate-50 rounded-xl border border-slate-100 transition-all overflow-hidden group">
               <img 
-                src="https://yt3.googleusercontent.com/rPf2xMdTh4GbNpWCnKAUFHtJRuGEBC6w7JegQeWGkQo9BxHbLt7vI206YwBdtIAAzeqRR2mHe6g=s900-c-k-c0x00ffffff-no-rj" 
+                src="/images/logo-techpratham.png" 
                 alt="TechPratham" 
                 className="max-h-full w-full object-contain transition-transform duration-300 group-hover:scale-110" 
-                onError={(e) => {
-                  const target = e.target as HTMLImageElement;
-                  target.src = "https://placehold.jp/24/64748b/ffffff/200x80.png?text=TechPratham";
-                }}
               />
             </div>
             <div className="h-40 flex items-center justify-center p-2 bg-slate-50 rounded-xl border border-slate-100 transition-all overflow-hidden group">
               <img 
-                src="https://xapotechsystems.com/images/xpotechsysytem.png" 
+                src="/images/logo-xepotech.png" 
                 alt="XepoTech" 
                 className="max-h-full w-full object-contain transition-transform duration-300 group-hover:scale-110" 
-                onError={(e) => {
-                  const target = e.target as HTMLImageElement;
-                  target.src = "https://placehold.jp/24/64748b/ffffff/200x80.png?text=XepoTech";
-                }}
               />
             </div>
             <div className="h-40 flex items-center justify-center p-2 bg-slate-50 rounded-xl border border-slate-100 transition-all overflow-hidden group">
