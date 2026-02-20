@@ -411,26 +411,26 @@ export default function Home() {
             <div className="relative space-y-12">
               <div className="bg-slate-800 p-8 rounded-3xl border border-slate-700 shadow-2xl">
                 <blockquote className="text-xl md:text-2xl font-medium leading-relaxed mb-6 italic text-slate-200">
-                  "Partnering with BondedWorks transformed our HR operations. We reduced our administrative overhead by 40% and improved compliance significantly."
+                  "The transition to BondedWorks' payroll system was seamless. Their attention to compliance and accuracy has given us complete peace of mind."
                 </blockquote>
                 <div className="flex items-center gap-4">
-                  <div className="h-12 w-12 rounded-full bg-teal-500/20 border border-teal-500/30 flex items-center justify-center font-bold text-lg text-teal-400">S</div>
+                  <div className="h-12 w-12 rounded-full bg-teal-500/20 border border-teal-500/30 flex items-center justify-center font-bold text-lg text-teal-400">P</div>
                   <div>
-                    <div className="font-bold text-white">Sarah Jenkins</div>
-                    <div className="text-teal-400 text-sm">VP of Operations, TechCorp</div>
+                    <div className="font-bold text-white">Pawan Dixit</div>
+                    <div className="text-teal-400 text-sm">Founder, Abgyan Overseas</div>
                   </div>
                 </div>
               </div>
 
               <div className="bg-slate-800 p-8 rounded-3xl border border-slate-700 shadow-2xl">
                 <blockquote className="text-xl md:text-2xl font-medium leading-relaxed mb-6 italic text-slate-200">
-                  "The automation provided by BondedWorks has been a game-changer for our payroll. Accuracy is 100%, and the support team is always available when we need them."
+                  "BondedWorks has transformed our HR operations. Their platform is intuitive, and their support team is exceptionally responsive and knowledgeable."
                 </blockquote>
                 <div className="flex items-center gap-4">
-                  <div className="h-12 w-12 rounded-full bg-teal-500/20 border border-teal-500/30 flex items-center justify-center font-bold text-lg text-teal-400">R</div>
+                  <div className="h-12 w-12 rounded-full bg-teal-500/20 border border-teal-500/30 flex items-center justify-center font-bold text-lg text-teal-400">S</div>
                   <div>
-                    <div className="font-bold text-white">Rajesh Kumar</div>
-                    <div className="text-teal-400 text-sm">Director of HR, Global Solutions</div>
+                    <div className="font-bold text-white">Saurabh Singh</div>
+                    <div className="text-teal-400 text-sm">Director, Croma Campus P. Ltd.</div>
                   </div>
                 </div>
               </div>
