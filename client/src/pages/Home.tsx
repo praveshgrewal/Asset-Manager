@@ -233,28 +233,28 @@ export default function Home() {
             <p className="text-lg text-slate-600">Leading enterprises across various sectors trust BondedWorks for their HR and payroll excellence.</p>
           </div>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 items-center">
-            <div className="h-40 flex items-center justify-center p-2 bg-slate-50 rounded-xl border border-slate-100 transition-all overflow-hidden group">
+            <div className="h-40 flex items-center justify-center p-6 bg-white rounded-xl border border-slate-100 shadow-sm transition-all overflow-hidden group">
               <img 
                 src="/images/logo-croma.png" 
                 alt="Croma Campus" 
                 className="max-h-full w-full object-contain transition-transform duration-300 group-hover:scale-110" 
               />
             </div>
-            <div className="h-40 flex items-center justify-center p-2 bg-slate-50 rounded-xl border border-slate-100 transition-all overflow-hidden group">
+            <div className="h-40 flex items-center justify-center p-6 bg-white rounded-xl border border-slate-100 shadow-sm transition-all overflow-hidden group">
               <img 
                 src="/images/logo-abgyan.png" 
                 alt="ABGyan Overseas" 
                 className="max-h-full w-full object-contain transition-transform duration-300 group-hover:scale-110" 
               />
             </div>
-            <div className="h-40 flex items-center justify-center p-2 bg-slate-50 rounded-xl border border-slate-100 transition-all overflow-hidden group">
+            <div className="h-40 flex items-center justify-center p-6 bg-white rounded-xl border border-slate-100 shadow-sm transition-all overflow-hidden group">
               <img 
                 src="/images/logo-techpratham.png" 
                 alt="TechPratham" 
                 className="max-h-full w-full object-contain transition-transform duration-300 group-hover:scale-110" 
               />
             </div>
-            <div className="h-40 flex items-center justify-center p-2 bg-slate-50 rounded-xl border border-slate-100 transition-all overflow-hidden group">
+            <div className="h-40 flex items-center justify-center p-6 bg-white rounded-xl border border-slate-100 shadow-sm transition-all overflow-hidden group">
               <img 
                 src="/images/logo-xepotech.png" 
                 alt="XepoTech" 
